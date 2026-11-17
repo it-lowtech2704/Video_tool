@@ -264,6 +264,49 @@ class KidsMotionAnimator:
         return bg
 
     @classmethod
+    def clean_display_title(cls, raw_title: str, word: str = "") -> str:
+        """
+        Chuẩn hóa tiêu đề chính để không bao giờ bị lặp từ kỳ cục hoặc tràn viền màn hình:
+        - Xóa bỏ việc lặp cả từ đánh vần và từ gốc (vd 'C - E - M - E - N - T : CEMENT MIXER' -> 'CEMENT MIXER').
+        - Với từ dài (> 4 ký tự) hoặc từ có khoảng trắng: chỉ hiển thị từ gốc viết hoa rõ ràng.
+        - Với từ ngắn (<= 4 ký tự, vd CAT, DOG, BUS): hiển thị dạng 'C - A - T : CAT' hoặc từ gốc.
+        - Loại bỏ gạch nối rác ' -   - ' sinh ra khi split ký tự có dấu cách.
+        """
+        raw = str(raw_title or "").strip()
+        w = str(word or "").strip().upper()
+        if not raw:
+            return w
+
+        # Nếu có dấu hai chấm ':'
+        if ":" in raw:
+            parts = [p.strip() for p in raw.split(":", 1)]
+            left, right = parts[0], parts[1]
+            left_clean = "".join(c for c in left if c.isalnum()).upper()
+            right_clean = "".join(c for c in right if c.isalnum()).upper()
+
+            # Nếu cả 2 vế là cùng 1 từ (một vế đánh vần, một vế từ gốc)
+            if left_clean == right_clean or (w and left_clean == "".join(c for c in w if c.isalnum())):
+                if len(right_clean) > 4 or " " in w or " " in right:
+                    return w if w else right.upper()
+                else:
+                    clean_left = " - ".join(list(right_clean))
+                    return f"{clean_left} : {right_clean}"
+
+        # Nếu có gạch nối rác giữa các từ
+        if " -   - " in raw or " - - " in raw:
+            return w if w else raw.replace(" -   - ", " ").replace(" - - ", " ")
+
+        # Nếu là chuỗi đánh vần từ dài đơn độc (vd 'W - A - T - E - R - M - E - L - O - N')
+        if " - " in raw:
+            compact = "".join(c for c in raw if c.isalnum()).upper()
+            if len(compact) > 4 or " " in w:
+                return w if w else compact
+
+        # Chuẩn hóa khoảng trắng
+        clean_res = " ".join(raw.split()).upper()
+        return clean_res if clean_res else w
+
+    @classmethod
     def render_animated_scene(
         cls,
         scene: Dict[str, Any],
@@ -308,19 +351,39 @@ class KidsMotionAnimator:
         # 3. Chuẩn bị Fonts
         cap_font_normal = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], 56)
         cap_font_active = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], 70)
-        title_font = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], 68)
-
         # Font hỗ trợ Full Color Emojis / Icons
         badge_font = cls._get_emoji_font(42)
 
-        # Tiêu đề chính (Phonics heading)
+        # Tiêu đề chính (Phonics heading) - Tự động làm sạch chống tràn chữ
         raw_title = scene.get("display_title", scene.get("word", tag.upper()))
-        display_title = raw_title.replace("-", " ").replace(":", " : ")
-        display_title = " ".join(display_title.split()).upper()
+        display_title = cls.clean_display_title(raw_title, scene.get("word", ""))
 
         counting_num = cls.detect_counting_target(scene, category, badge_text)
         if counting_num > 1 and str(counting_num) not in display_title:
             display_title = f"{display_title} ({counting_num})"
+
+        # Layout và Font chữ thích ứng thông minh (Safe Margin Guard: max 920px)
+        max_title_w = width - 160  # 920px an toàn tuyệt đối trên màn 1080p
+        base_title_size = 68
+        title_font = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], base_title_size)
+
+        dummy_img = Image.new("RGBA", (1, 1))
+        dummy_draw = ImageDraw.Draw(dummy_img)
+        bbox = dummy_draw.textbbox((0, 0), display_title, font=title_font)
+        title_w = bbox[2] - bbox[0]
+
+        title_lines = [display_title]
+        if title_w > max_title_w:
+            scaled_size = max(38, int(base_title_size * (max_title_w / title_w)))
+            title_font = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], scaled_size)
+            bbox = dummy_draw.textbbox((0, 0), display_title, font=title_font)
+            title_w = bbox[2] - bbox[0]
+
+            if title_w > max_title_w and " " in display_title:
+                w_parts = display_title.split()
+                mid = max(1, len(w_parts) // 2)
+                title_lines = [" ".join(w_parts[:mid]), " ".join(w_parts[mid:])]
+                title_font = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], 50)
 
         badge_str = str(badge_text).strip() if badge_text else f"★ {tag.upper()} ★"
 
@@ -445,11 +508,18 @@ class KidsMotionAnimator:
                     iy = int(cur_card_y - img_size // 2)
                     frame.paste(hero_resized, (ix, iy), mask)
 
-            # 5. Tiêu đề Phonics Spelled Heading (Remotion Spring Entrance)
+            # 5. Tiêu đề Phonics Spelled Heading (Remotion Spring Entrance & Anti-Overflow Guard)
             h_spring = Spring.calculate(t - 0.25, mass=1.0, stiffness=135.0, damping=13.0)
             if h_spring > 0:
                 h_y = int(1260 - 25 * (1.0 - min(1.0, h_spring)))
-                draw.text((width // 2, h_y), display_title, font=title_font, fill="#FFFFFF", stroke_width=8, stroke_fill="#0F172A", anchor="mm")
+                if len(title_lines) == 1:
+                    draw.text((width // 2, h_y), title_lines[0], font=title_font, fill="#FFFFFF", stroke_width=8, stroke_fill="#0F172A", anchor="mm")
+                else:
+                    line_gap = 56
+                    start_y = h_y - (len(title_lines) - 1) * line_gap // 2
+                    for l_idx, line_txt in enumerate(title_lines):
+                        cur_ly = start_y + l_idx * line_gap
+                        draw.text((width // 2, cur_ly), line_txt, font=title_font, fill="#FFFFFF", stroke_width=7, stroke_fill="#0F172A", anchor="mm")
 
             # 6. Phụ đề nảy chữ Kinetic Typography (Alex Hormozi / TikTok Style)
             if words_data:

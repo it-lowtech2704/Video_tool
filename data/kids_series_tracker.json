@@ -164,7 +164,7 @@
             {
               "number": "2",
               "word": "ELEPHANT",
-              "display_title": "E - L - E - P - H - A - N - T",
+              "display_title": "ELEPHANT",
               "display_sub": "The Gentle Giant Elephant",
               "speech": "Look at the huge ELEPHANT! It has a long trunk and big ears! So cute!",
               "image_tag": "elephant",
@@ -184,7 +184,7 @@
             {
               "number": "3",
               "word": "MONKEY",
-              "display_title": "M - O - N - K - E - Y",
+              "display_title": "MONKEY",
               "display_sub": "The Playful Cheerful Monkey",
               "speech": "Here is a funny MONKEY swinging in the trees! Ooh ooh aah aah!",
               "image_tag": "monkey",
@@ -204,7 +204,7 @@
             {
               "number": "4",
               "word": "ZEBRA",
-              "display_title": "Z - E - B - R - A : ZEBRA",
+              "display_title": "ZEBRA",
               "display_sub": "The Black and White Striped Zebra",
               "speech": "And a lovely ZEBRA with black and white stripes! You are super smart!",
               "image_tag": "zebra",
@@ -243,7 +243,7 @@
             {
               "number": "1",
               "word": "DOLPHIN",
-              "display_title": "D - O - L - P - H - I - N : DOLPHIN",
+              "display_title": "DOLPHIN",
               "display_sub": "The Happy Jumping Dolphin",
               "speech": "Splash! Here is a friendly DOLPHIN! D-O-L-P-H-I-N, Dolphin! Jumping high in the sea! Say Dolphin!",
               "image_tag": "dolphin",
@@ -263,7 +263,7 @@
             {
               "number": "2",
               "word": "OCTOPUS",
-              "display_title": "O - C - T - O - P - U - S : OCTOPUS",
+              "display_title": "OCTOPUS",
               "display_sub": "The Eight Arm Octopus",
               "speech": "Look! An OCTOPUS! O-C-T-O-P-U-S, Octopus! Eight wiggly arms! Wiggle, wiggle!",
               "image_tag": "octopus",
@@ -283,7 +283,7 @@
             {
               "number": "3",
               "word": "TURTLE",
-              "display_title": "T - U - R - T - L - E : TURTLE",
+              "display_title": "TURTLE",
               "display_sub": "The Gentle Sea Turtle",
               "speech": "Slow and steady, a gentle sea TURTLE! T-U-R-T-L-E, Turtle! Swimming in the coral reef!",
               "image_tag": "turtle",
@@ -303,7 +303,7 @@
             {
               "number": "4",
               "word": "WHALE",
-              "display_title": "W - H - A - L - E : WHALE",
+              "display_title": "WHALE",
               "display_sub": "The Giant Blue Whale",
               "speech": "Whoosh! A gigantic friendly WHALE! W-H-A-L-E, Whale! Spouting water into the sky! Fantastic!",
               "image_tag": "whale",
@@ -402,7 +402,7 @@
             {
               "number": "4",
               "word": "RABBIT",
-              "display_title": "R - A - B - B - I - T : RABBIT",
+              "display_title": "RABBIT",
               "display_sub": "The Hop Hop Little Bunny",
               "speech": "And a little hop-hop RABBIT! R-A-B-B-I-T, Rabbit! Long fluffy ears twitching! So sweet!",
               "image_tag": "rabbit",
@@ -441,7 +441,7 @@
             {
               "number": "1",
               "word": "PANDA",
-              "display_title": "P - A - N - D - A : PANDA",
+              "display_title": "PANDA",
               "display_sub": "The Chubby Playful Panda",
               "speech": "Look! A cute chubby baby PANDA! P-A-N-D-A, Panda! Eating yummy bamboo! Say Panda!",
               "image_tag": "panda",
@@ -461,7 +461,7 @@
             {
               "number": "2",
               "word": "KOALA",
-              "display_title": "K - O - A - L - A : KOALA",
+              "display_title": "KOALA",
               "display_sub": "The Sweet Little Koala",
               "speech": "High in the tree! A gentle KOALA! K-O-A-L-A, Koala! Fluffy round ears! So sweet!",
               "image_tag": "koala",
@@ -481,7 +481,7 @@
             {
               "number": "3",
               "word": "PENGUIN",
-              "display_title": "P - E - N - G - U - I - N : PENGUIN",
+              "display_title": "PENGUIN",
               "display_sub": "The Happy Waddling Penguin",
               "speech": "Waddle, waddle! A happy little PENGUIN! P-E-N-G-U-I-N, Penguin! Swimming in cold ice! Splash!",
               "image_tag": "penguin",
@@ -501,7 +501,7 @@
             {
               "number": "4",
               "word": "HORSE",
-              "display_title": "H - O - R - S - E : HORSE",
+              "display_title": "HORSE",
               "display_sub": "The Gentle Galloping Horse",
               "speech": "And a beautiful gentle HORSE! H-O-R-S-E, Horse! Gallop, gallop, clip clop! You are wonderful!",
               "image_tag": "horse",
@@ -540,7 +540,7 @@
             {
               "number": "1",
               "word": "DOLPHIN",
-              "display_title": "D - O - L - P - H - I - N : DOLPHIN",
+              "display_title": "DOLPHIN",
               "display_sub": "The Happy Jumping Dolphin",
               "speech": "Splash! Here is a friendly DOLPHIN! D-O-L-P-H-I-N, Dolphin! Jumping high in the sea! Say Dolphin!",
               "image_tag": "dolphin",
@@ -560,7 +560,7 @@
             {
               "number": "2",
               "word": "OCTOPUS",
-              "display_title": "O - C - T - O - P - U - S : OCTOPUS",
+              "display_title": "OCTOPUS",
               "display_sub": "The Eight Arm Octopus",
               "speech": "Look! An OCTOPUS! O-C-T-O-P-U-S, Octopus! Eight wiggly arms! Wiggle, wiggle!",
               "image_tag": "octopus",
@@ -580,7 +580,7 @@
             {
               "number": "3",
               "word": "TURTLE",
-              "display_title": "T - U - R - T - L - E : TURTLE",
+              "display_title": "TURTLE",
               "display_sub": "The Gentle Sea Turtle",
               "speech": "Slow and steady, a gentle sea TURTLE! T-U-R-T-L-E, Turtle! Swimming in the coral reef!",
               "image_tag": "turtle",
@@ -600,7 +600,7 @@
             {
               "number": "4",
               "word": "WHALE",
-              "display_title": "W - H - A - L - E : WHALE",
+              "display_title": "WHALE",
               "display_sub": "The Giant Blue Whale",
               "speech": "Whoosh! A gigantic friendly WHALE! W-H-A-L-E, Whale! Spouting water into the sky! Fantastic!",
               "image_tag": "whale",
@@ -699,7 +699,7 @@
             {
               "number": "4",
               "word": "RABBIT",
-              "display_title": "R - A - B - B - I - T : RABBIT",
+              "display_title": "RABBIT",
               "display_sub": "The Hop Hop Little Bunny",
               "speech": "And a little hop-hop RABBIT! R-A-B-B-I-T, Rabbit! Long fluffy ears twitching! So sweet!",
               "image_tag": "rabbit",
@@ -738,7 +738,7 @@
             {
               "number": "1",
               "word": "PANDA",
-              "display_title": "P - A - N - D - A : PANDA",
+              "display_title": "PANDA",
               "display_sub": "The Chubby Playful Panda",
               "speech": "Look! A cute chubby baby PANDA! P-A-N-D-A, Panda! Eating yummy bamboo! Say Panda!",
               "image_tag": "panda",
@@ -758,7 +758,7 @@
             {
               "number": "2",
               "word": "KOALA",
-              "display_title": "K - O - A - L - A : KOALA",
+              "display_title": "KOALA",
               "display_sub": "The Sweet Little Koala",
               "speech": "High in the tree! A gentle KOALA! K-O-A-L-A, Koala! Fluffy round ears! So sweet!",
               "image_tag": "koala",
@@ -778,7 +778,7 @@
             {
               "number": "3",
               "word": "PENGUIN",
-              "display_title": "P - E - N - G - U - I - N : PENGUIN",
+              "display_title": "PENGUIN",
               "display_sub": "The Happy Waddling Penguin",
               "speech": "Waddle, waddle! A happy little PENGUIN! P-E-N-G-U-I-N, Penguin! Swimming in cold ice! Splash!",
               "image_tag": "penguin",
@@ -798,7 +798,7 @@
             {
               "number": "4",
               "word": "HORSE",
-              "display_title": "H - O - R - S - E : HORSE",
+              "display_title": "HORSE",
               "display_sub": "The Gentle Galloping Horse",
               "speech": "And a beautiful gentle HORSE! H-O-R-S-E, Horse! Gallop, gallop, clip clop! You are wonderful!",
               "image_tag": "horse",
@@ -837,7 +837,7 @@
             {
               "number": "1",
               "word": "TIGER",
-              "display_title": "T - I - G - E - R : TIGER",
+              "display_title": "TIGER",
               "display_sub": "The Brave Little Striped Tiger",
               "speech": "Look who is here! A playful baby TIGER! T-I-G-E-R, Tiger! Soft orange fur and cute stripes! Say Tiger!",
               "image_tag": "tiger",
@@ -936,7 +936,7 @@
             {
               "number": "1",
               "word": "TIGER",
-              "display_title": "T - I - G - E - R : TIGER",
+              "display_title": "TIGER",
               "display_sub": "The Brave Little Striped Tiger",
               "speech": "Look who is here! A playful baby TIGER! T-I-G-E-R, Tiger! Soft orange fur and cute stripes! Say Tiger!",
               "image_tag": "tiger",
@@ -1035,7 +1035,7 @@
             {
               "number": "1",
               "word": "HEDGEHOG",
-              "display_title": "H - E - D - G - E - H - O - G : HEDGEHOG",
+              "display_title": "HEDGEHOG",
               "display_sub": "The Gentle Little Prickly Hedgehog",
               "speech": "Look under the leaves! A cute little HEDGEHOG! H-E-D-G-E-H-O-G, Hedgehog! Soft little quills and a sweet button nose! Say Hedgehog!",
               "image_tag": "hedgehog",
@@ -1055,7 +1055,7 @@
             {
               "number": "2",
               "word": "SQUIRREL",
-              "display_title": "S - Q - U - I - R - R - E - L : SQUIRREL",
+              "display_title": "SQUIRREL",
               "display_sub": "The Bushy Tailed Acorn Squirrel",
               "speech": "Look up in the tree! A playful SQUIRREL! S-Q-U-I-R-R-E-L, Squirrel! Fluffy bushy tail holding a tasty acorn! So cute!",
               "image_tag": "squirrel",
@@ -1075,7 +1075,7 @@
             {
               "number": "3",
               "word": "CHAMELEON",
-              "display_title": "C - H - A - M - E - L - E - O - N : CHAMELEON",
+              "display_title": "CHAMELEON",
               "display_sub": "The Colorful Magic Chameleon",
               "speech": "Watch closely! A colorful CHAMELEON! C-H-A-M-E-L-E-O-N, Chameleon! Changing colors on the branch like magic!",
               "image_tag": "chameleon",
@@ -1095,7 +1095,7 @@
             {
               "number": "4",
               "word": "KANGAROO",
-              "display_title": "K - A - N - G - A - R - O - O : KANGAROO",
+              "display_title": "KANGAROO",
               "display_sub": "The Happy Hopping Kangaroo",
               "speech": "Boing, boing! A hopping KANGAROO! K-A-N-G-A-R-O-O, Kangaroo! Carrying a cute little baby in its pouch! Wonderful!",
               "image_tag": "kangaroo",
@@ -1150,7 +1150,7 @@
             {
               "number": "2",
               "word": "WALRUS",
-              "display_title": "W - A - L - R - U - S : WALRUS",
+              "display_title": "WALRUS",
               "display_sub": "The Friendly Gentle Tusk Walrus",
               "speech": "Look at the big friendly WALRUS! W-A-L-R-U-S, Walrus! Two white tusks and a cheerful bristly smile! So cozy!",
               "image_tag": "walrus",
@@ -1170,7 +1170,7 @@
             {
               "number": "3",
               "word": "SEA OTTER",
-              "display_title": "S - E - A -   - O - T - T - E - R : SEA OTTER",
+              "display_title": "SEA OTTER",
               "display_sub": "The Floating Sweet Sea Otter",
               "speech": "Floating on the water! A sweet SEA OTTER! S-E-A O-T-T-E-R, Sea Otter! Resting on its back holding a seashell!",
               "image_tag": "sea_otter",
@@ -1190,7 +1190,7 @@
             {
               "number": "4",
               "word": "ARCTIC FOX",
-              "display_title": "A - R - C - T - I - C -   - F - O - X : ARCTIC FOX",
+              "display_title": "ARCTIC FOX",
               "display_sub": "The Pure Snow Arctic Fox",
               "speech": "Running in the soft snow! A pure white ARCTIC FOX! F-O-X, Fox! Fluffy snow coat keeping it warm and cheerful! Super smart!",
               "image_tag": "arctic_fox",
@@ -1237,7 +1237,7 @@
             {
               "number": "1",
               "word": "DOCTOR",
-              "display_title": "D - O - C - T - O - R",
+              "display_title": "DOCTOR",
               "display_sub": "The Caring Doctor Helps Us",
               "speech": "Who helps us stay healthy? A DOCTOR! Doctors take care of you when you feel sick!",
               "image_tag": "doctor",
@@ -1257,7 +1257,7 @@
             {
               "number": "2",
               "word": "TEACHER",
-              "display_title": "T - E - A - C - H - E - R",
+              "display_title": "TEACHER",
               "display_sub": "The Wonderful Kind Teacher",
               "speech": "Next is a TEACHER! Teachers help us read books and learn so many fun things!",
               "image_tag": "teacher",
@@ -1277,7 +1277,7 @@
             {
               "number": "3",
               "word": "FIREFIGHTER",
-              "display_title": "F - I - R - E - F - I - G - H - T - E - R",
+              "display_title": "FIREFIGHTER",
               "display_sub": "The Brave Firefighter",
               "speech": "Look! A brave FIREFIGHTER driving a big red fire truck to keep everyone safe!",
               "image_tag": "firefighter",
@@ -1297,7 +1297,7 @@
             {
               "number": "4",
               "word": "POLICE",
-              "display_title": "P - O - L - I - C - E",
+              "display_title": "POLICE",
               "display_sub": "The Friendly Police Officer",
               "speech": "And a friendly POLICE OFFICER keeping our neighborhood safe and happy!",
               "image_tag": "police",
@@ -1336,7 +1336,7 @@
             {
               "number": "1",
               "word": "PILOT",
-              "display_title": "P - I - L - O - T : PILOT",
+              "display_title": "PILOT",
               "display_sub": "The High Flying Airplane Pilot",
               "speech": "Flying high above the clouds! A PILOT! P-I-L-O-T, Pilot! Flying the big airplane! Say Pilot!",
               "image_tag": "pilot",
@@ -1356,7 +1356,7 @@
             {
               "number": "2",
               "word": "ASTRONAUT",
-              "display_title": "A - S - T - R - O - N - A - U - T : ASTRONAUT",
+              "display_title": "ASTRONAUT",
               "display_sub": "The Brave Space Astronaut",
               "speech": "3, 2, 1, Blast off! An ASTRONAUT! Floating in outer space with sparkling stars!",
               "image_tag": "astronaut",
@@ -1376,7 +1376,7 @@
             {
               "number": "3",
               "word": "SAILOR",
-              "display_title": "S - A - I - L - O - R : SAILOR",
+              "display_title": "SAILOR",
               "display_sub": "The Ocean Explorer Sailor",
               "speech": "Sailing across the blue ocean! A SAILOR! Guiding the ship across the waves!",
               "image_tag": "sailor",
@@ -1396,7 +1396,7 @@
             {
               "number": "4",
               "word": "DRIVER",
-              "display_title": "D - R - I - V - E - R : DRIVER",
+              "display_title": "DRIVER",
               "display_sub": "The Friendly School Bus Driver",
               "speech": "And a friendly DRIVER! Driving the big school bus to bring friends to class! Beep beep!",
               "image_tag": "driver",
@@ -1455,7 +1455,7 @@
             {
               "number": "2",
               "word": "BAKER",
-              "display_title": "B - A - K - E - R : BAKER",
+              "display_title": "BAKER",
               "display_sub": "The Sweet Bread Baker",
               "speech": "Baking warm sweet bread! A BAKER! Mixing yummy cakes and cookies! Yum, yum!",
               "image_tag": "baker",
@@ -1475,7 +1475,7 @@
             {
               "number": "3",
               "word": "FARMER",
-              "display_title": "F - A - R - M - E - R : FARMER",
+              "display_title": "FARMER",
               "display_sub": "The Friendly Green Farmer",
               "speech": "Growing delicious fresh vegetables! A FARMER! Taking care of sweet apples and carrots!",
               "image_tag": "farmer",
@@ -1495,7 +1495,7 @@
             {
               "number": "4",
               "word": "WAITER",
-              "display_title": "W - A - I - T - E - R : WAITER",
+              "display_title": "WAITER",
               "display_sub": "The Helpful Polite Waiter",
               "speech": "And a polite WAITER! Serving delicious healthy food with a big smile! Great job!",
               "image_tag": "waiter",
@@ -1554,7 +1554,7 @@
             {
               "number": "2",
               "word": "BAKER",
-              "display_title": "B - A - K - E - R : BAKER",
+              "display_title": "BAKER",
               "display_sub": "The Sweet Bread Baker",
               "speech": "Baking warm sweet bread! A BAKER! Mixing yummy cakes and cookies! Yum, yum!",
               "image_tag": "baker",
@@ -1574,7 +1574,7 @@
             {
               "number": "3",
               "word": "FARMER",
-              "display_title": "F - A - R - M - E - R : FARMER",
+              "display_title": "FARMER",
               "display_sub": "The Friendly Green Farmer",
               "speech": "Growing delicious fresh vegetables! A FARMER! Taking care of sweet apples and carrots!",
               "image_tag": "farmer",
@@ -1594,7 +1594,7 @@
             {
               "number": "4",
               "word": "WAITER",
-              "display_title": "W - A - I - T - E - R : WAITER",
+              "display_title": "WAITER",
               "display_sub": "The Helpful Polite Waiter",
               "speech": "And a polite WAITER! Serving delicious healthy food with a big smile! Great job!",
               "image_tag": "waiter",
@@ -1633,7 +1633,7 @@
             {
               "number": "1",
               "word": "PILOT",
-              "display_title": "P - I - L - O - T : PILOT",
+              "display_title": "PILOT",
               "display_sub": "The High Flying Airplane Pilot",
               "speech": "Flying high above the clouds! A PILOT! P-I-L-O-T, Pilot! Flying the big airplane! Say Pilot!",
               "image_tag": "pilot",
@@ -1653,7 +1653,7 @@
             {
               "number": "2",
               "word": "ASTRONAUT",
-              "display_title": "A - S - T - R - O - N - A - U - T : ASTRONAUT",
+              "display_title": "ASTRONAUT",
               "display_sub": "The Brave Space Astronaut",
               "speech": "3, 2, 1, Blast off! An ASTRONAUT! Floating in outer space with sparkling stars!",
               "image_tag": "astronaut",
@@ -1673,7 +1673,7 @@
             {
               "number": "3",
               "word": "SAILOR",
-              "display_title": "S - A - I - L - O - R : SAILOR",
+              "display_title": "SAILOR",
               "display_sub": "The Ocean Explorer Sailor",
               "speech": "Sailing across the blue ocean! A SAILOR! Guiding the ship across the waves!",
               "image_tag": "sailor",
@@ -1693,7 +1693,7 @@
             {
               "number": "4",
               "word": "DRIVER",
-              "display_title": "D - R - I - V - E - R : DRIVER",
+              "display_title": "DRIVER",
               "display_sub": "The Friendly School Bus Driver",
               "speech": "And a friendly DRIVER! Driving the big school bus to bring friends to class! Beep beep!",
               "image_tag": "driver",
@@ -1752,7 +1752,7 @@
             {
               "number": "2",
               "word": "BAKER",
-              "display_title": "B - A - K - E - R : BAKER",
+              "display_title": "BAKER",
               "display_sub": "The Sweet Bread Baker",
               "speech": "Baking warm sweet bread! A BAKER! Mixing yummy cakes and cookies! Yum, yum!",
               "image_tag": "baker",
@@ -1772,7 +1772,7 @@
             {
               "number": "3",
               "word": "FARMER",
-              "display_title": "F - A - R - M - E - R : FARMER",
+              "display_title": "FARMER",
               "display_sub": "The Friendly Green Farmer",
               "speech": "Growing delicious fresh vegetables! A FARMER! Taking care of sweet apples and carrots!",
               "image_tag": "farmer",
@@ -1792,7 +1792,7 @@
             {
               "number": "4",
               "word": "WAITER",
-              "display_title": "W - A - I - T - E - R : WAITER",
+              "display_title": "WAITER",
               "display_sub": "The Helpful Polite Waiter",
               "speech": "And a polite WAITER! Serving delicious healthy food with a big smile! Great job!",
               "image_tag": "waiter",
@@ -1831,7 +1831,7 @@
             {
               "number": "1",
               "word": "PILOT",
-              "display_title": "P - I - L - O - T : PILOT",
+              "display_title": "PILOT",
               "display_sub": "The High Flying Airplane Pilot",
               "speech": "Flying high above the clouds! A PILOT! P-I-L-O-T, Pilot! Flying the big airplane! Say Pilot!",
               "image_tag": "pilot",
@@ -1851,7 +1851,7 @@
             {
               "number": "2",
               "word": "ASTRONAUT",
-              "display_title": "A - S - T - R - O - N - A - U - T : ASTRONAUT",
+              "display_title": "ASTRONAUT",
               "display_sub": "The Brave Space Astronaut",
               "speech": "3, 2, 1, Blast off! An ASTRONAUT! Floating in outer space with sparkling stars!",
               "image_tag": "astronaut",
@@ -1871,7 +1871,7 @@
             {
               "number": "3",
               "word": "SAILOR",
-              "display_title": "S - A - I - L - O - R : SAILOR",
+              "display_title": "SAILOR",
               "display_sub": "The Ocean Explorer Sailor",
               "speech": "Sailing across the blue ocean! A SAILOR! Guiding the ship across the waves!",
               "image_tag": "sailor",
@@ -1891,7 +1891,7 @@
             {
               "number": "4",
               "word": "DRIVER",
-              "display_title": "D - R - I - V - E - R : DRIVER",
+              "display_title": "DRIVER",
               "display_sub": "The Friendly School Bus Driver",
               "speech": "And a friendly DRIVER! Driving the big school bus to bring friends to class! Beep beep!",
               "image_tag": "driver",
@@ -1950,7 +1950,7 @@
             {
               "number": "2",
               "word": "BAKER",
-              "display_title": "B - A - K - E - R : BAKER",
+              "display_title": "BAKER",
               "display_sub": "The Sweet Bread Baker",
               "speech": "Baking warm sweet bread! A BAKER! Mixing yummy cakes and cookies! Yum, yum!",
               "image_tag": "baker",
@@ -1970,7 +1970,7 @@
             {
               "number": "3",
               "word": "FARMER",
-              "display_title": "F - A - R - M - E - R : FARMER",
+              "display_title": "FARMER",
               "display_sub": "The Friendly Green Farmer",
               "speech": "Growing delicious fresh vegetables! A FARMER! Taking care of sweet apples and carrots!",
               "image_tag": "farmer",
@@ -1990,7 +1990,7 @@
             {
               "number": "4",
               "word": "WAITER",
-              "display_title": "W - A - I - T - E - R : WAITER",
+              "display_title": "WAITER",
               "display_sub": "The Helpful Polite Waiter",
               "speech": "And a polite WAITER! Serving delicious healthy food with a big smile! Great job!",
               "image_tag": "waiter",
@@ -2028,7 +2028,7 @@
             {
               "number": "1",
               "word": "PILOT",
-              "display_title": "P - I - L - O - T : PILOT",
+              "display_title": "PILOT",
               "display_sub": "The High Flying Airplane Pilot",
               "speech": "Flying high above the clouds! A PILOT! P-I-L-O-T, Pilot! Flying the big airplane! Say Pilot!",
               "image_tag": "pilot",
@@ -2048,7 +2048,7 @@
             {
               "number": "2",
               "word": "ASTRONAUT",
-              "display_title": "A - S - T - R - O - N - A - U - T : ASTRONAUT",
+              "display_title": "ASTRONAUT",
               "display_sub": "The Brave Space Astronaut",
               "speech": "3, 2, 1, Blast off! An ASTRONAUT! Floating in outer space with sparkling stars!",
               "image_tag": "astronaut",
@@ -2068,7 +2068,7 @@
             {
               "number": "3",
               "word": "SAILOR",
-              "display_title": "S - A - I - L - O - R : SAILOR",
+              "display_title": "SAILOR",
               "display_sub": "The Ocean Explorer Sailor",
               "speech": "Sailing across the blue ocean! A SAILOR! Guiding the ship across the waves!",
               "image_tag": "sailor",
@@ -2088,7 +2088,7 @@
             {
               "number": "4",
               "word": "DRIVER",
-              "display_title": "D - R - I - V - E - R : DRIVER",
+              "display_title": "DRIVER",
               "display_sub": "The Friendly School Bus Driver",
               "speech": "And a friendly DRIVER! Driving the big school bus to bring friends to class! Beep beep!",
               "image_tag": "driver",
@@ -2180,7 +2180,7 @@
             {
               "number": "3",
               "word": "THREE",
-              "display_title": "3 - THREE",
+              "display_title": "THREE",
               "display_sub": "Three Floating Balloons",
               "speech": "Number THREE! Three colorful balloons floating high in the sky! One, two, three!",
               "image_tag": "balloons",
@@ -2200,7 +2200,7 @@
             {
               "number": "4",
               "word": "FOUR",
-              "display_title": "4 - FOUR",
+              "display_title": "FOUR",
               "display_sub": "Four Swimming Duckies",
               "speech": "Number FOUR! Four happy yellow ducklings swimming together! Quack quack!",
               "image_tag": "ducks",
@@ -2279,7 +2279,7 @@
             {
               "number": "3",
               "word": "SEVEN",
-              "display_title": "S - E - V - E - N : SEVEN",
+              "display_title": "SEVEN",
               "display_sub": "Seven Sweet Yummy Candies",
               "speech": "Number SEVEN! Seven sweet yummy candies! Rainbow colors everywhere!",
               "image_tag": "candy",
@@ -2299,7 +2299,7 @@
             {
               "number": "4",
               "word": "EIGHT",
-              "display_title": "E - I - G - H - T : EIGHT",
+              "display_title": "EIGHT",
               "display_sub": "Eight Bright Coloring Crayons",
               "speech": "Number EIGHT! Eight bright coloring crayons! You are a counting superstar!",
               "image_tag": "crayon",
@@ -2378,7 +2378,7 @@
             {
               "number": "3",
               "word": "SEVEN",
-              "display_title": "S - E - V - E - N : SEVEN",
+              "display_title": "SEVEN",
               "display_sub": "Seven Sweet Yummy Candies",
               "speech": "Number SEVEN! Seven sweet yummy candies! Rainbow colors everywhere!",
               "image_tag": "candy",
@@ -2398,7 +2398,7 @@
             {
               "number": "4",
               "word": "EIGHT",
-              "display_title": "E - I - G - H - T : EIGHT",
+              "display_title": "EIGHT",
               "display_sub": "Eight Bright Coloring Crayons",
               "speech": "Number EIGHT! Eight bright coloring crayons! You are a counting superstar!",
               "image_tag": "crayon",
@@ -2477,7 +2477,7 @@
             {
               "number": "3",
               "word": "SEVEN",
-              "display_title": "S - E - V - E - N : SEVEN",
+              "display_title": "SEVEN",
               "display_sub": "Seven Sweet Yummy Candies",
               "speech": "Number SEVEN! Seven sweet yummy candies! Rainbow colors everywhere!",
               "image_tag": "candy",
@@ -2497,7 +2497,7 @@
             {
               "number": "4",
               "word": "EIGHT",
-              "display_title": "E - I - G - H - T : EIGHT",
+              "display_title": "EIGHT",
               "display_sub": "Eight Bright Coloring Crayons",
               "speech": "Number EIGHT! Eight bright coloring crayons! You are a counting superstar!",
               "image_tag": "crayon",
@@ -2576,7 +2576,7 @@
             {
               "number": "3",
               "word": "SEVEN",
-              "display_title": "S - E - V - E - N : SEVEN",
+              "display_title": "SEVEN",
               "display_sub": "Seven Sweet Yummy Candies",
               "speech": "Number SEVEN! Seven sweet yummy candies! Rainbow colors everywhere!",
               "image_tag": "candy",
@@ -2596,7 +2596,7 @@
             {
               "number": "4",
               "word": "EIGHT",
-              "display_title": "E - I - G - H - T : EIGHT",
+              "display_title": "EIGHT",
               "display_sub": "Eight Bright Coloring Crayons",
               "speech": "Number EIGHT! Eight bright coloring crayons! You are a counting superstar!",
               "image_tag": "crayon",
@@ -2675,7 +2675,7 @@
             {
               "number": "3",
               "word": "SEVEN",
-              "display_title": "S - E - V - E - N : SEVEN",
+              "display_title": "SEVEN",
               "display_sub": "Seven Sweet Yummy Candies",
               "speech": "Number SEVEN! Seven sweet yummy candies! Rainbow colors everywhere!",
               "image_tag": "candy",
@@ -2695,7 +2695,7 @@
             {
               "number": "4",
               "word": "EIGHT",
-              "display_title": "E - I - G - H - T : EIGHT",
+              "display_title": "EIGHT",
               "display_sub": "Eight Bright Coloring Crayons",
               "speech": "Number EIGHT! Eight bright coloring crayons! You are a counting superstar!",
               "image_tag": "crayon",
@@ -2734,7 +2734,7 @@
             {
               "number": "1",
               "word": "SEVEN",
-              "display_title": "S - E - V - E - N : SEVEN",
+              "display_title": "SEVEN",
               "display_sub": "Seven Fluttering Butterflies",
               "speech": "Count with me! Number SEVEN! Seven colorful butterflies fluttering high! Say Seven!",
               "image_tag": "butterfly",
@@ -2754,7 +2754,7 @@
             {
               "number": "2",
               "word": "EIGHT",
-              "display_title": "E - I - G - H - T : EIGHT",
+              "display_title": "EIGHT",
               "display_sub": "Eight Sweet Red Cherries",
               "speech": "Number EIGHT! Eight sweet shiny cherries bouncing together! Yum, yum!",
               "image_tag": "cherry",
@@ -2833,7 +2833,7 @@
             {
               "number": "1",
               "word": "SEVEN",
-              "display_title": "S - E - V - E - N : SEVEN",
+              "display_title": "SEVEN",
               "display_sub": "Seven Fluttering Butterflies",
               "speech": "Count with me! Number SEVEN! Seven colorful butterflies fluttering high! Say Seven!",
               "image_tag": "butterfly",
@@ -2853,7 +2853,7 @@
             {
               "number": "2",
               "word": "EIGHT",
-              "display_title": "E - I - G - H - T : EIGHT",
+              "display_title": "EIGHT",
               "display_sub": "Eight Sweet Red Cherries",
               "speech": "Number EIGHT! Eight sweet shiny cherries bouncing together! Yum, yum!",
               "image_tag": "cherry",
@@ -2974,7 +2974,7 @@
             {
               "number": "3",
               "word": "THREE",
-              "display_title": "T - H - R - E - E : THREE",
+              "display_title": "THREE",
               "display_sub": "Three Colorful Floating Balloons",
               "speech": "Number THREE! Three colorful bright balloons floating high in the sky! Up, up, up!",
               "image_tag": "balloons",
@@ -3043,7 +3043,7 @@
             {
               "number": "A",
               "word": "APPLE",
-              "display_title": "A is for APPLE",
+              "display_title": "A IS FOR APPLE",
               "display_sub": "Ah - Ah - Apple",
               "speech": "Letter A! A is for APPLE! Ah, ah, apple! Can you say A?",
               "image_tag": "apple",
@@ -3063,7 +3063,7 @@
             {
               "number": "B",
               "word": "BALL",
-              "display_title": "B is for BALL",
+              "display_title": "B IS FOR BALL",
               "display_sub": "Buh - Buh - Ball",
               "speech": "Letter B! B is for BALL! Buh, buh, ball! Bouncing so high!",
               "image_tag": "ball",
@@ -3083,7 +3083,7 @@
             {
               "number": "C",
               "word": "CAT",
-              "display_title": "C is for CAT",
+              "display_title": "C IS FOR CAT",
               "display_sub": "Cuh - Cuh - Cat",
               "speech": "Letter C! C is for CAT! Cuh, cuh, cat! The cute little kitty!",
               "image_tag": "cat",
@@ -3103,7 +3103,7 @@
             {
               "number": "D",
               "word": "DOG",
-              "display_title": "D is for DOG",
+              "display_title": "D IS FOR DOG",
               "display_sub": "Duh - Duh - Dog",
               "speech": "Letter D! D is for DOG! Duh, duh, dog! Fantastic reading!",
               "image_tag": "dog",
@@ -3142,7 +3142,7 @@
             {
               "number": "1",
               "word": "ELEPHANT",
-              "display_title": "E - L - E - P - H - A - N - T : ELEPHANT",
+              "display_title": "ELEPHANT",
               "display_sub": "Eh - Eh - Elephant",
               "speech": "Letter E! E is for ELEPHANT! Eh, eh, elephant! Big ears and long trunk! Say E!",
               "image_tag": "elephant",
@@ -3182,7 +3182,7 @@
             {
               "number": "3",
               "word": "GIRAFFE",
-              "display_title": "G - I - R - A - F - F - E : GIRAFFE",
+              "display_title": "GIRAFFE",
               "display_sub": "Juh - Juh - Giraffe",
               "speech": "Letter G! G is for GIRAFFE! Juh, juh, giraffe! Tall neck reaching the sky!",
               "image_tag": "giraffe",
@@ -3202,7 +3202,7 @@
             {
               "number": "4",
               "word": "HORSE",
-              "display_title": "H - O - R - S - E : HORSE",
+              "display_title": "HORSE",
               "display_sub": "Huh - Huh - Horse",
               "speech": "Letter H! H is for HORSE! Huh, huh, horse! Gallop, gallop so fast! Super reading!",
               "image_tag": "horse",
@@ -3241,7 +3241,7 @@
             {
               "number": "1",
               "word": "ICE CREAM",
-              "display_title": "I - C - E -   - C - R - E - A - M : ICE CREAM",
+              "display_title": "ICE CREAM",
               "display_sub": "Ih - Ih - Ice Cream",
               "speech": "Letter I! I is for ICE CREAM! Ih, ih, ice cream! Sweet and cold treat! Say I!",
               "image_tag": "icecream",
@@ -3261,7 +3261,7 @@
             {
               "number": "2",
               "word": "JELLY",
-              "display_title": "J - E - L - L - Y : JELLY",
+              "display_title": "JELLY",
               "display_sub": "Juh - Juh - Jelly",
               "speech": "Letter J! J is for JELLY! Juh, juh, jelly! Wiggle and jiggle!",
               "image_tag": "jelly",
@@ -3281,7 +3281,7 @@
             {
               "number": "3",
               "word": "KANGAROO",
-              "display_title": "K - A - N - G - A - R - O - O : KANGAROO",
+              "display_title": "KANGAROO",
               "display_sub": "Kuh - Kuh - Kangaroo",
               "speech": "Letter K! K is for KANGAROO! Kuh, kuh, kangaroo! Hop, hop, hopping high!",
               "image_tag": "kangaroo",
@@ -3340,7 +3340,7 @@
             {
               "number": "1",
               "word": "ICE CREAM",
-              "display_title": "I - C - E -   - C - R - E - A - M : ICE CREAM",
+              "display_title": "ICE CREAM",
               "display_sub": "Ih - Ih - Ice Cream",
               "speech": "Letter I! I is for ICE CREAM! Ih, ih, ice cream! Sweet and cold treat! Say I!",
               "image_tag": "icecream",
@@ -3360,7 +3360,7 @@
             {
               "number": "2",
               "word": "JELLY",
-              "display_title": "J - E - L - L - Y : JELLY",
+              "display_title": "JELLY",
               "display_sub": "Juh - Juh - Jelly",
               "speech": "Letter J! J is for JELLY! Juh, juh, jelly! Wiggle and jiggle!",
               "image_tag": "jelly",
@@ -3380,7 +3380,7 @@
             {
               "number": "3",
               "word": "KANGAROO",
-              "display_title": "K - A - N - G - A - R - O - O : KANGAROO",
+              "display_title": "KANGAROO",
               "display_sub": "Kuh - Kuh - Kangaroo",
               "speech": "Letter K! K is for KANGAROO! Kuh, kuh, kangaroo! Hop, hop, hopping high!",
               "image_tag": "kangaroo",
@@ -3439,7 +3439,7 @@
             {
               "number": "1",
               "word": "MONKEY",
-              "display_title": "M - O - N - K - E - Y : MONKEY",
+              "display_title": "MONKEY",
               "display_sub": "Muh - Muh - Monkey",
               "speech": "Letter M! M is for MONKEY! Muh, muh, monkey! Swinging happily in the trees! Say M!",
               "image_tag": "monkey",
@@ -3538,7 +3538,7 @@
             {
               "number": "1",
               "word": "MONKEY",
-              "display_title": "M - O - N - K - E - Y : MONKEY",
+              "display_title": "MONKEY",
               "display_sub": "Muh - Muh - Monkey",
               "speech": "Letter M! M is for MONKEY! Muh, muh, monkey! Swinging happily in the trees! Say M!",
               "image_tag": "monkey",
@@ -3637,7 +3637,7 @@
             {
               "number": "1",
               "word": "QUEEN",
-              "display_title": "Q - U - E - E - N : QUEEN",
+              "display_title": "QUEEN",
               "display_sub": "Quh - Quh - Queen",
               "speech": "Letter Q! Q is for QUEEN! Quh, quh, queen! A royal shiny golden crown! Say Q!",
               "image_tag": "queen",
@@ -3657,7 +3657,7 @@
             {
               "number": "2",
               "word": "ROBOT",
-              "display_title": "R - O - B - O - T : ROBOT",
+              "display_title": "ROBOT",
               "display_sub": "Ruh - Ruh - Robot",
               "speech": "Letter R! R is for ROBOT! Ruh, ruh, robot! Beep beep friendly toy robot!",
               "image_tag": "robot",
@@ -3697,7 +3697,7 @@
             {
               "number": "4",
               "word": "TIGER",
-              "display_title": "T - I - G - E - R : TIGER",
+              "display_title": "TIGER",
               "display_sub": "Tuh - Tuh - Tiger",
               "speech": "Letter T! T is for TIGER! Tuh, tuh, tiger! Brave little striped tiger cub! Super reading!",
               "image_tag": "tiger",
@@ -3736,7 +3736,7 @@
             {
               "number": "1",
               "word": "QUEEN",
-              "display_title": "Q - U - E - E - N : QUEEN",
+              "display_title": "QUEEN",
               "display_sub": "Quh - Quh - Queen",
               "speech": "Letter Q! Q is for QUEEN! Quh, quh, queen! A royal shiny golden crown! Say Q!",
               "image_tag": "queen",
@@ -3756,7 +3756,7 @@
             {
               "number": "2",
               "word": "ROBOT",
-              "display_title": "R - O - B - O - T : ROBOT",
+              "display_title": "ROBOT",
               "display_sub": "Ruh - Ruh - Robot",
               "speech": "Letter R! R is for ROBOT! Ruh, ruh, robot! Beep beep friendly toy robot!",
               "image_tag": "robot",
@@ -3796,7 +3796,7 @@
             {
               "number": "4",
               "word": "TIGER",
-              "display_title": "T - I - G - E - R : TIGER",
+              "display_title": "TIGER",
               "display_sub": "Tuh - Tuh - Tiger",
               "speech": "Letter T! T is for TIGER! Tuh, tuh, tiger! Brave little striped tiger cub! Super reading!",
               "image_tag": "tiger",
@@ -3835,7 +3835,7 @@
             {
               "number": "1",
               "word": "ELEPHANT",
-              "display_title": "E - L - E - P - H - A - N - T : ELEPHANT",
+              "display_title": "ELEPHANT",
               "display_sub": "Eh - Eh - Elephant",
               "speech": "Letter E! E is for ELEPHANT! Eh, eh, elephant! Big ears and long trunk! Say E!",
               "image_tag": "elephant",
@@ -3875,7 +3875,7 @@
             {
               "number": "3",
               "word": "GIRAFFE",
-              "display_title": "G - I - R - A - F - F - E : GIRAFFE",
+              "display_title": "GIRAFFE",
               "display_sub": "Juh - Juh - Giraffe",
               "speech": "Letter G! G is for GIRAFFE! Juh, juh, giraffe! Tall neck reaching the sky!",
               "image_tag": "giraffe",
@@ -3895,7 +3895,7 @@
             {
               "number": "4",
               "word": "HORSE",
-              "display_title": "H - O - R - S - E : HORSE",
+              "display_title": "HORSE",
               "display_sub": "Huh - Huh - Horse",
               "speech": "Letter H! H is for HORSE! Huh, huh, horse! Gallop, gallop so fast! Super reading!",
               "image_tag": "horse",
@@ -3986,7 +3986,7 @@
             {
               "number": "3",
               "word": "TRAIN",
-              "display_title": "T - R - A - I - N : TRAIN",
+              "display_title": "TRAIN",
               "display_sub": "Choo Choo Express Train",
               "speech": "Here comes the colorful TRAIN! Choo choo! The train rides along the track!",
               "image_tag": "train",
@@ -4006,7 +4006,7 @@
             {
               "number": "4",
               "word": "BICYCLE",
-              "display_title": "B - I - C - Y - C - L - E",
+              "display_title": "BICYCLE",
               "display_sub": "Ring Ring Fun Bicycle",
               "speech": "And a fun BICYCLE! Ring, ring goes the bell! Pedal pedal so fast!",
               "image_tag": "bicycle",
@@ -4045,7 +4045,7 @@
             {
               "number": "1",
               "word": "FIRE TRUCK",
-              "display_title": "F - I - R - E -   - T - R - U - C - K : FIRE TRUCK",
+              "display_title": "FIRE TRUCK",
               "display_sub": "Wee-Woo Big Red Fire Truck",
               "speech": "Wee-woo! Here comes the big red FIRE TRUCK! Rushing to help! Say Fire Truck!",
               "image_tag": "firefighter",
@@ -4065,7 +4065,7 @@
             {
               "number": "2",
               "word": "POLICE CAR",
-              "display_title": "P - O - L - I - C - E -   - C - A - R : POLICE CAR",
+              "display_title": "POLICE CAR",
               "display_sub": "Flashing Blue Police Car",
               "speech": "Look at the POLICE CAR! Blue lights flashing! Keeping everyone safe!",
               "image_tag": "police",
@@ -4085,7 +4085,7 @@
             {
               "number": "3",
               "word": "AMBULANCE",
-              "display_title": "A - M - B - U - L - A - N - C - E : AMBULANCE",
+              "display_title": "AMBULANCE",
               "display_sub": "Hurry Up Caring Ambulance",
               "speech": "An AMBULANCE is hurrying! Beep-beep! Helping friends get to the doctor!",
               "image_tag": "car",
@@ -4105,7 +4105,7 @@
             {
               "number": "4",
               "word": "HELICOPTER",
-              "display_title": "H - E - L - I - C - O - P - T - E - R : HELICOPTER",
+              "display_title": "HELICOPTER",
               "display_sub": "Chop-Chop Rescue Helicopter",
               "speech": "Chop, chop, chop! A rescue HELICOPTER flying in the sky! Fantastic!",
               "image_tag": "helicopter",
@@ -4144,7 +4144,7 @@
             {
               "number": "1",
               "word": "EXCAVATOR",
-              "display_title": "E - X - C - A - V - A - T - O - R : EXCAVATOR",
+              "display_title": "EXCAVATOR",
               "display_sub": "The Scoop Scoop Excavator",
               "speech": "Digging in the ground! An EXCAVATOR! Scoop, scoop, scooping dirt! Say Excavator!",
               "image_tag": "excavator",
@@ -4164,7 +4164,7 @@
             {
               "number": "2",
               "word": "BULLDOZER",
-              "display_title": "B - U - L - L - D - O - Z - E - R : BULLDOZER",
+              "display_title": "BULLDOZER",
               "display_sub": "The Push Push Strong Bulldozer",
               "speech": "A strong yellow BULLDOZER! Pushing heavy rocks out of the way!",
               "image_tag": "bulldozer",
@@ -4184,7 +4184,7 @@
             {
               "number": "3",
               "word": "DUMP TRUCK",
-              "display_title": "D - U - M - P -   - T - R - U - C - K : DUMP TRUCK",
+              "display_title": "DUMP TRUCK",
               "display_sub": "The Heavy Hauling Dump Truck",
               "speech": "Here comes a DUMP TRUCK! Carrying big piles of sand and rocks! Dump it out!",
               "image_tag": "truck",
@@ -4204,7 +4204,7 @@
             {
               "number": "4",
               "word": "CRANE",
-              "display_title": "C - R - A - N - E : CRANE",
+              "display_title": "CRANE",
               "display_sub": "The High Lifting Giant Crane",
               "speech": "And a giant tall CRANE! Lifting heavy beams up into the sky! Super builders!",
               "image_tag": "crane",
@@ -4243,7 +4243,7 @@
             {
               "number": "1",
               "word": "EXCAVATOR",
-              "display_title": "E - X - C - A - V - A - T - O - R : EXCAVATOR",
+              "display_title": "EXCAVATOR",
               "display_sub": "The Scoop Scoop Excavator",
               "speech": "Digging in the ground! An EXCAVATOR! Scoop, scoop, scooping dirt! Say Excavator!",
               "image_tag": "excavator",
@@ -4263,7 +4263,7 @@
             {
               "number": "2",
               "word": "BULLDOZER",
-              "display_title": "B - U - L - L - D - O - Z - E - R : BULLDOZER",
+              "display_title": "BULLDOZER",
               "display_sub": "The Push Push Strong Bulldozer",
               "speech": "A strong yellow BULLDOZER! Pushing heavy rocks out of the way!",
               "image_tag": "bulldozer",
@@ -4283,7 +4283,7 @@
             {
               "number": "3",
               "word": "DUMP TRUCK",
-              "display_title": "D - U - M - P -   - T - R - U - C - K : DUMP TRUCK",
+              "display_title": "DUMP TRUCK",
               "display_sub": "The Heavy Hauling Dump Truck",
               "speech": "Here comes a DUMP TRUCK! Carrying big piles of sand and rocks! Dump it out!",
               "image_tag": "truck",
@@ -4303,7 +4303,7 @@
             {
               "number": "4",
               "word": "CRANE",
-              "display_title": "C - R - A - N - E : CRANE",
+              "display_title": "CRANE",
               "display_sub": "The High Lifting Giant Crane",
               "speech": "And a giant tall CRANE! Lifting heavy beams up into the sky! Super builders!",
               "image_tag": "crane",
@@ -4342,7 +4342,7 @@
             {
               "number": "1",
               "word": "AIRPLANE",
-              "display_title": "A - I - R - P - L - A - N - E : AIRPLANE",
+              "display_title": "AIRPLANE",
               "display_sub": "The High Soaring Airplane",
               "speech": "Whoosh! Look up in the sky, an AIRPLANE! Flying high above the fluffy white clouds!",
               "image_tag": "airplane",
@@ -4382,7 +4382,7 @@
             {
               "number": "3",
               "word": "SUBMARINE",
-              "display_title": "S - U - B - M - A - R - I - N - E : SUBMARINE",
+              "display_title": "SUBMARINE",
               "display_sub": "The Deep Diving Submarine",
               "speech": "Going deep underwater, a yellow SUBMARINE! Exploring colorful ocean coral reefs!",
               "image_tag": "submarine",
@@ -4402,7 +4402,7 @@
             {
               "number": "4",
               "word": "ROCKET",
-              "display_title": "R - O - C - K - E - T : ROCKET",
+              "display_title": "ROCKET",
               "display_sub": "The Blast Off Space Rocket",
               "speech": "3, 2, 1, blast off! A mighty ROCKET! Zooming up to visit the glowing moon and stars!",
               "image_tag": "rocket",
@@ -4441,7 +4441,7 @@
             {
               "number": "1",
               "word": "AIRPLANE",
-              "display_title": "A - I - R - P - L - A - N - E : AIRPLANE",
+              "display_title": "AIRPLANE",
               "display_sub": "The High Soaring Airplane",
               "speech": "Whoosh! Look up in the sky, an AIRPLANE! Flying high above the fluffy white clouds!",
               "image_tag": "airplane",
@@ -4481,7 +4481,7 @@
             {
               "number": "3",
               "word": "SUBMARINE",
-              "display_title": "S - U - B - M - A - R - I - N - E : SUBMARINE",
+              "display_title": "SUBMARINE",
               "display_sub": "The Deep Diving Submarine",
               "speech": "Going deep underwater, a yellow SUBMARINE! Exploring colorful ocean coral reefs!",
               "image_tag": "submarine",
@@ -4501,7 +4501,7 @@
             {
               "number": "4",
               "word": "ROCKET",
-              "display_title": "R - O - C - K - E - T : ROCKET",
+              "display_title": "ROCKET",
               "display_sub": "The Blast Off Space Rocket",
               "speech": "3, 2, 1, blast off! A mighty ROCKET! Zooming up to visit the glowing moon and stars!",
               "image_tag": "rocket",
@@ -4540,7 +4540,7 @@
             {
               "number": "1",
               "word": "TRACTOR",
-              "display_title": "T - R - A - C - T - O - R : TRACTOR",
+              "display_title": "TRACTOR",
               "display_sub": "Chug-Chug Green Farm Tractor",
               "speech": "Chug chug! A strong green TRACTOR! Helping on the big sunny farm! Say Tractor!",
               "image_tag": "tractor",
@@ -4560,7 +4560,7 @@
             {
               "number": "2",
               "word": "MOTORCYCLE",
-              "display_title": "M - O - T - O - R - C - Y - C - L - E : MOTORCYCLE",
+              "display_title": "MOTORCYCLE",
               "display_sub": "Vroom-Vroom Cool Motorcycle",
               "speech": "Vroom vroom! Look at the cool MOTORCYCLE! Riding fast with chubby wheels!",
               "image_tag": "motorcycle",
@@ -4580,7 +4580,7 @@
             {
               "number": "3",
               "word": "SCOOTER",
-              "display_title": "S - C - O - O - T - E - R : SCOOTER",
+              "display_title": "SCOOTER",
               "display_sub": "Beep-Beep Fun Little Scooter",
               "speech": "Beep beep! A fun little SCOOTER! Whizzing down the sidewalk so cheerfully!",
               "image_tag": "scooter",
@@ -4639,7 +4639,7 @@
             {
               "number": "1",
               "word": "TRACTOR",
-              "display_title": "T - R - A - C - T - O - R : TRACTOR",
+              "display_title": "TRACTOR",
               "display_sub": "Chug-Chug Green Farm Tractor",
               "speech": "Chug chug! A strong green TRACTOR! Helping on the big sunny farm! Say Tractor!",
               "image_tag": "tractor",
@@ -4659,7 +4659,7 @@
             {
               "number": "2",
               "word": "MOTORCYCLE",
-              "display_title": "M - O - T - O - R - C - Y - C - L - E : MOTORCYCLE",
+              "display_title": "MOTORCYCLE",
               "display_sub": "Vroom-Vroom Cool Motorcycle",
               "speech": "Vroom vroom! Look at the cool MOTORCYCLE! Riding fast with chubby wheels!",
               "image_tag": "motorcycle",
@@ -4679,7 +4679,7 @@
             {
               "number": "3",
               "word": "SCOOTER",
-              "display_title": "S - C - O - O - T - E - R : SCOOTER",
+              "display_title": "SCOOTER",
               "display_sub": "Beep-Beep Fun Little Scooter",
               "speech": "Beep beep! A fun little SCOOTER! Whizzing down the sidewalk so cheerfully!",
               "image_tag": "scooter",
@@ -4738,7 +4738,7 @@
             {
               "number": "1",
               "word": "FIRE TRUCK",
-              "display_title": "F - I - R - E -   - T - R - U - C - K : FIRE TRUCK",
+              "display_title": "FIRE TRUCK",
               "display_sub": "Wee-Woo Big Red Fire Truck",
               "speech": "Wee-woo! Here comes the big red FIRE TRUCK! Rushing to help! Say Fire Truck!",
               "image_tag": "firefighter",
@@ -4758,7 +4758,7 @@
             {
               "number": "2",
               "word": "POLICE CAR",
-              "display_title": "P - O - L - I - C - E -   - C - A - R : POLICE CAR",
+              "display_title": "POLICE CAR",
               "display_sub": "Flashing Blue Police Car",
               "speech": "Look at the POLICE CAR! Blue lights flashing! Keeping everyone safe!",
               "image_tag": "police",
@@ -4778,7 +4778,7 @@
             {
               "number": "3",
               "word": "AMBULANCE",
-              "display_title": "A - M - B - U - L - A - N - C - E : AMBULANCE",
+              "display_title": "AMBULANCE",
               "display_sub": "Hurry Up Caring Ambulance",
               "speech": "An AMBULANCE is hurrying! Beep-beep! Helping friends get to the doctor!",
               "image_tag": "car",
@@ -4798,7 +4798,7 @@
             {
               "number": "4",
               "word": "HELICOPTER",
-              "display_title": "H - E - L - I - C - O - P - T - E - R : HELICOPTER",
+              "display_title": "HELICOPTER",
               "display_sub": "Chop-Chop Rescue Helicopter",
               "speech": "Chop, chop, chop! A rescue HELICOPTER flying in the sky! Fantastic!",
               "image_tag": "helicopter",
@@ -4837,7 +4837,7 @@
             {
               "number": "1",
               "word": "MONSTER TRUCK",
-              "display_title": "M - O - N - S - T - E - R -   - T - R - U - C - K : MONSTER TRUCK",
+              "display_title": "MONSTER TRUCK",
               "display_sub": "The Big Bouncy Monster Truck",
               "speech": "Vroom! A giant MONSTER TRUCK! M-O-N-S-T-E-R, Monster Truck! Huge chunky tires bouncing high! Say Monster Truck!",
               "image_tag": "monster_truck",
@@ -4857,7 +4857,7 @@
             {
               "number": "2",
               "word": "CEMENT MIXER",
-              "display_title": "C - E - M - E - N - T -   - M - I - X - E - R : CEMENT MIXER",
+              "display_title": "CEMENT MIXER",
               "display_sub": "The Spinning Drum Cement Mixer",
               "speech": "Round and round! A CEMENT MIXER! Spinning a big colorful mixing drum to build houses! So cool!",
               "image_tag": "cement_mixer",
@@ -4877,7 +4877,7 @@
             {
               "number": "3",
               "word": "STEAM ROLLER",
-              "display_title": "S - T - E - A - M -   - R - O - L - L - E - R : STEAM ROLLER",
+              "display_title": "STEAM ROLLER",
               "display_sub": "The Heavy Rolling Steam Roller",
               "speech": "Roll, roll, roll! A heavy STEAM ROLLER! Rolling the road smooth and flat for cars to drive on!",
               "image_tag": "steam_roller",
@@ -4897,7 +4897,7 @@
             {
               "number": "4",
               "word": "GARBAGE TRUCK",
-              "display_title": "G - A - R - B - A - G - E -   - T - R - U - C - K : GARBAGE TRUCK",
+              "display_title": "GARBAGE TRUCK",
               "display_sub": "The Helpful Green Garbage Truck",
               "speech": "Beep beep! Here comes the green GARBAGE TRUCK! Keeping our city clean and beautiful! You are awesome!",
               "image_tag": "garbage_truck",
@@ -4934,7 +4934,7 @@
             {
               "number": "1",
               "word": "HOT AIR BALLOON",
-              "display_title": "H - O - T -   - A - I - R -   - B - A - L - L - O - O - N : HOT AIR BALLOON",
+              "display_title": "HOT AIR BALLOON",
               "display_sub": "The Rainbow Hot Air Balloon",
               "speech": "Up, up and away! A colorful HOT AIR BALLOON! Floating gently with the puffy white clouds! Say Balloon!",
               "image_tag": "hot_air_balloon",
@@ -4954,7 +4954,7 @@
             {
               "number": "2",
               "word": "SAILBOAT",
-              "display_title": "S - A - I - L - B - O - A - T : SAILBOAT",
+              "display_title": "SAILBOAT",
               "display_sub": "The Gentle White Sailboat",
               "speech": "Gliding on the sparkling water, a peaceful SAILBOAT! Catching the gentle breeze with white sails!",
               "image_tag": "sailboat",
@@ -4974,7 +4974,7 @@
             {
               "number": "3",
               "word": "HOVERCRAFT",
-              "display_title": "H - O - V - E - R - C - R - A - F - T : HOVERCRAFT",
+              "display_title": "HOVERCRAFT",
               "display_sub": "The Fast Skimming Hovercraft",
               "speech": "Whoosh! Look at the HOVERCRAFT! Gliding smoothly over water and land with a big spinning fan!",
               "image_tag": "hovercraft",
@@ -4994,7 +4994,7 @@
             {
               "number": "4",
               "word": "ROCKET",
-              "display_title": "R - O - C - K - E - T : ROCKET",
+              "display_title": "ROCKET",
               "display_sub": "The Shining Cosmic Rocket",
               "speech": "Zooming into outer space! A mighty ROCKET! Flying among distant twinkling stars! Out of this world!",
               "image_tag": "rocket",
@@ -5140,7 +5140,7 @@
             {
               "number": "1",
               "word": "ORANGE",
-              "display_title": "O - R - A - N - G - E : ORANGE",
+              "display_title": "ORANGE",
               "display_sub": "Juicy Sweet Orange",
               "speech": "This is ORANGE! Orange like a juicy sweet orange fruit! Can you say Orange?",
               "image_tag": "orange",
@@ -5160,7 +5160,7 @@
             {
               "number": "2",
               "word": "PURPLE",
-              "display_title": "P - U - R - P - L - E : PURPLE",
+              "display_title": "PURPLE",
               "display_sub": "Magical Purple Butterfly",
               "speech": "This is PURPLE! Purple like a magical butterfly fluttering by! Say Purple!",
               "image_tag": "butterfly",
@@ -5200,7 +5200,7 @@
             {
               "number": "4",
               "word": "BROWN",
-              "display_title": "B - R - O - W - N : BROWN",
+              "display_title": "BROWN",
               "display_sub": "Friendly Cuddly Brown Teddy",
               "speech": "This is BROWN! Brown like a warm cuddly teddy bear! You know your colors!",
               "image_tag": "teddy",
@@ -5239,7 +5239,7 @@
             {
               "number": "1",
               "word": "ORANGE",
-              "display_title": "O - R - A - N - G - E : ORANGE",
+              "display_title": "ORANGE",
               "display_sub": "Juicy Sweet Orange",
               "speech": "This is ORANGE! Orange like a juicy sweet orange fruit! Can you say Orange?",
               "image_tag": "orange",
@@ -5259,7 +5259,7 @@
             {
               "number": "2",
               "word": "PURPLE",
-              "display_title": "P - U - R - P - L - E : PURPLE",
+              "display_title": "PURPLE",
               "display_sub": "Magical Purple Butterfly",
               "speech": "This is PURPLE! Purple like a magical butterfly fluttering by! Say Purple!",
               "image_tag": "butterfly",
@@ -5299,7 +5299,7 @@
             {
               "number": "4",
               "word": "BROWN",
-              "display_title": "B - R - O - W - N : BROWN",
+              "display_title": "BROWN",
               "display_sub": "Friendly Cuddly Brown Teddy",
               "speech": "This is BROWN! Brown like a warm cuddly teddy bear! You know your colors!",
               "image_tag": "teddy",
@@ -5338,7 +5338,7 @@
             {
               "number": "1",
               "word": "RAINBOW",
-              "display_title": "R - A - I - N - B - O - W : RAINBOW",
+              "display_title": "RAINBOW",
               "display_sub": "The Shining Colorful Rainbow",
               "speech": "Look up in the sky! A magical RAINBOW! R-A-I-N-B-O-W, Rainbow! All beautiful colors! Say Rainbow!",
               "image_tag": "rainbow",
@@ -5358,7 +5358,7 @@
             {
               "number": "2",
               "word": "ORANGE",
-              "display_title": "O - R - A - N - G - E : ORANGE",
+              "display_title": "ORANGE",
               "display_sub": "Juicy Sweet Orange",
               "speech": "This is vibrant ORANGE! Sweet and bright like the sun! Can you say Orange?",
               "image_tag": "orange",
@@ -5378,7 +5378,7 @@
             {
               "number": "3",
               "word": "PURPLE",
-              "display_title": "P - U - R - P - L - E : PURPLE",
+              "display_title": "PURPLE",
               "display_sub": "Magical Purple Butterfly",
               "speech": "This is magical PURPLE! Like a gentle fluttering butterfly! Say Purple!",
               "image_tag": "butterfly",
@@ -5437,7 +5437,7 @@
             {
               "number": "1",
               "word": "WHITE",
-              "display_title": "W - H - I - T - E : WHITE",
+              "display_title": "WHITE",
               "display_sub": "Fluffy Pure White Cloud",
               "speech": "This is WHITE! Pure and soft like a fluffy cloud floating in the clear sky!",
               "image_tag": "cloud",
@@ -5457,7 +5457,7 @@
             {
               "number": "2",
               "word": "BLACK",
-              "display_title": "B - L - A - C - K : BLACK",
+              "display_title": "BLACK",
               "display_sub": "Cute Little Black Kitty",
               "speech": "This is BLACK! Like a charming little black kitten playing with soft yarn!",
               "image_tag": "cat",
@@ -5497,7 +5497,7 @@
             {
               "number": "4",
               "word": "SILVER",
-              "display_title": "S - I - L - V - E - R : SILVER",
+              "display_title": "SILVER",
               "display_sub": "Gentle Soft Silver Moon",
               "speech": "And this is SILVER! Gentle and shiny like the crescent moon shining down on us!",
               "image_tag": "moon",
@@ -5536,7 +5536,7 @@
             {
               "number": "1",
               "word": "WHITE",
-              "display_title": "W - H - I - T - E : WHITE",
+              "display_title": "WHITE",
               "display_sub": "Fluffy Pure White Cloud",
               "speech": "This is WHITE! Pure and soft like a fluffy cloud floating in the clear sky!",
               "image_tag": "cloud",
@@ -5556,7 +5556,7 @@
             {
               "number": "2",
               "word": "BLACK",
-              "display_title": "B - L - A - C - K : BLACK",
+              "display_title": "BLACK",
               "display_sub": "Cute Little Black Kitty",
               "speech": "This is BLACK! Like a charming little black kitten playing with soft yarn!",
               "image_tag": "cat",
@@ -5596,7 +5596,7 @@
             {
               "number": "4",
               "word": "SILVER",
-              "display_title": "S - I - L - V - E - R : SILVER",
+              "display_title": "SILVER",
               "display_sub": "Gentle Soft Silver Moon",
               "speech": "And this is SILVER! Gentle and shiny like the crescent moon shining down on us!",
               "image_tag": "moon",
@@ -5655,7 +5655,7 @@
             {
               "number": "2",
               "word": "VIOLET",
-              "display_title": "V - I - O - L - E - T : VIOLET",
+              "display_title": "VIOLET",
               "display_sub": "Sweet Blooming Violet Flower",
               "speech": "This is VIOLET! Sweet and lovely like blooming flowers in a sunny meadow!",
               "image_tag": "flower",
@@ -5675,7 +5675,7 @@
             {
               "number": "3",
               "word": "CORAL",
-              "display_title": "C - O - R - A - L : CORAL",
+              "display_title": "CORAL",
               "display_sub": "Joyful Coral Pink Starfish",
               "speech": "This is CORAL! Warm and pinkish like a happy little starfish on the beach!",
               "image_tag": "starfish",
@@ -5695,7 +5695,7 @@
             {
               "number": "4",
               "word": "TURQUOISE",
-              "display_title": "T - U - R - Q - U - O - I - S - E : TURQUOISE",
+              "display_title": "TURQUOISE",
               "display_sub": "Gentle Ocean Turquoise Turtle",
               "speech": "And this is TURQUOISE! Sparkling like the clear ocean water and swimming turtle! Wonderful!",
               "image_tag": "turtle",
@@ -5754,7 +5754,7 @@
             {
               "number": "2",
               "word": "VIOLET",
-              "display_title": "V - I - O - L - E - T : VIOLET",
+              "display_title": "VIOLET",
               "display_sub": "Sweet Blooming Violet Flower",
               "speech": "This is VIOLET! Sweet and lovely like blooming flowers in a sunny meadow!",
               "image_tag": "flower",
@@ -5774,7 +5774,7 @@
             {
               "number": "3",
               "word": "CORAL",
-              "display_title": "C - O - R - A - L : CORAL",
+              "display_title": "CORAL",
               "display_sub": "Joyful Coral Pink Starfish",
               "speech": "This is CORAL! Warm and pinkish like a happy little starfish on the beach!",
               "image_tag": "starfish",
@@ -5794,7 +5794,7 @@
             {
               "number": "4",
               "word": "TURQUOISE",
-              "display_title": "T - U - R - Q - U - O - I - S - E : TURQUOISE",
+              "display_title": "TURQUOISE",
               "display_sub": "Gentle Ocean Turquoise Turtle",
               "speech": "And this is TURQUOISE! Sparkling like the clear ocean water and swimming turtle! Wonderful!",
               "image_tag": "turtle",
@@ -5833,7 +5833,7 @@
             {
               "number": "1",
               "word": "ORANGE",
-              "display_title": "O - R - A - N - G - E : ORANGE",
+              "display_title": "ORANGE",
               "display_sub": "Juicy Sweet Orange",
               "speech": "This is ORANGE! Orange like a juicy sweet orange fruit! Can you say Orange?",
               "image_tag": "orange",
@@ -5853,7 +5853,7 @@
             {
               "number": "2",
               "word": "PURPLE",
-              "display_title": "P - U - R - P - L - E : PURPLE",
+              "display_title": "PURPLE",
               "display_sub": "Magical Purple Butterfly",
               "speech": "This is PURPLE! Purple like a magical butterfly fluttering by! Say Purple!",
               "image_tag": "butterfly",
@@ -5893,7 +5893,7 @@
             {
               "number": "4",
               "word": "BROWN",
-              "display_title": "B - R - O - W - N : BROWN",
+              "display_title": "BROWN",
               "display_sub": "Friendly Cuddly Brown Teddy",
               "speech": "This is BROWN! Brown like a warm cuddly teddy bear! You know your colors!",
               "image_tag": "teddy",
@@ -5942,7 +5942,7 @@
             {
               "number": "1",
               "word": "APPLE",
-              "display_title": "A - P - P - L - E",
+              "display_title": "APPLE",
               "display_sub": "Crunchy Sweet Red Apple",
               "speech": "Yum! This is an APPLE! Crunchy, juicy and so sweet! Apples are healthy!",
               "image_tag": "apple",
@@ -5962,7 +5962,7 @@
             {
               "number": "2",
               "word": "BANANA",
-              "display_title": "B - A - N - A - N - A",
+              "display_title": "BANANA",
               "display_sub": "Delicious Yellow Banana",
               "speech": "Look at the yellow BANANA! Monkeys love bananas, and so do we! Peel and eat!",
               "image_tag": "banana",
@@ -5982,7 +5982,7 @@
             {
               "number": "3",
               "word": "ORANGE",
-              "display_title": "O - R - A - N - G - E",
+              "display_title": "ORANGE",
               "display_sub": "Juicy Fresh Sweet Orange",
               "speech": "Here is a round sweet ORANGE! Full of sunshine and vitamin C! Yummy!",
               "image_tag": "orange",
@@ -6002,7 +6002,7 @@
             {
               "number": "4",
               "word": "STRAWBERRY",
-              "display_title": "S - T - R - A - W - B - E - R - R - Y",
+              "display_title": "STRAWBERRY",
               "display_sub": "Bright Red Sweet Strawberry",
               "speech": "And a lovely STRAWBERRY with tiny seeds! You did a fantastic job learning fruits!",
               "image_tag": "strawberry",
@@ -6041,7 +6041,7 @@
             {
               "number": "1",
               "word": "MANGO",
-              "display_title": "M - A - N - G - O : MANGO",
+              "display_title": "MANGO",
               "display_sub": "Sweet Golden Ripe Mango",
               "speech": "Yum! A sweet golden MANGO! M-A-N-G-O, Mango! So soft and juicy! Say Mango!",
               "image_tag": "mango",
@@ -6061,7 +6061,7 @@
             {
               "number": "2",
               "word": "PINEAPPLE",
-              "display_title": "P - I - N - E - A - P - P - L - E : PINEAPPLE",
+              "display_title": "PINEAPPLE",
               "display_sub": "The Crowned Sweet Pineapple",
               "speech": "Look at the PINEAPPLE! P-I-N-E-A-P-P-L-E, Pineapple! Wearing a green crown!",
               "image_tag": "pineapple",
@@ -6081,7 +6081,7 @@
             {
               "number": "3",
               "word": "WATERMELON",
-              "display_title": "W - A - T - E - R - M - E - L - O - N : WATERMELON",
+              "display_title": "WATERMELON",
               "display_sub": "Juicy Refreshing Watermelon",
               "speech": "A big green WATERMELON! Crunchy, sweet, and full of cool water! Yum, yum!",
               "image_tag": "watermelon",
@@ -6101,7 +6101,7 @@
             {
               "number": "4",
               "word": "COCONUT",
-              "display_title": "C - O - C - O - N - U - T : COCONUT",
+              "display_title": "COCONUT",
               "display_sub": "Cool Tropical Island Coconut",
               "speech": "And a round COCONUT! C-O-C-O-N-U-T, Coconut! Cool coconut water! Delicious!",
               "image_tag": "coconut",
@@ -6140,7 +6140,7 @@
             {
               "number": "1",
               "word": "GRAPES",
-              "display_title": "G - R - A - P - E - S : GRAPES",
+              "display_title": "GRAPES",
               "display_sub": "Juicy Sweet Purple Grapes",
               "speech": "Yum! Look at the juicy purple GRAPES! G-R-A-P-E-S, Grapes! Sweet bunch of purple fruit! Say Grapes!",
               "image_tag": "grapes",
@@ -6160,7 +6160,7 @@
             {
               "number": "2",
               "word": "PEACH",
-              "display_title": "P - E - A - C - H : PEACH",
+              "display_title": "PEACH",
               "display_sub": "Soft Fuzzy Pink Peach",
               "speech": "Here is a lovely soft PEACH! P-E-A-C-H, Peach! Sweet fuzzy pink cheeks! Delicious!",
               "image_tag": "peach",
@@ -6180,7 +6180,7 @@
             {
               "number": "3",
               "word": "CHERRY",
-              "display_title": "C - H - E - R - R - Y : CHERRY",
+              "display_title": "CHERRY",
               "display_sub": "Shiny Bright Red Cherries",
               "speech": "Look at the pair of shiny red CHERRIES! C-H-E-R-R-Y, Cherry! Bouncing together! Yum, yum!",
               "image_tag": "cherry",
@@ -6200,7 +6200,7 @@
             {
               "number": "4",
               "word": "LEMON",
-              "display_title": "L - E - M - O - N : LEMON",
+              "display_title": "LEMON",
               "display_sub": "Fresh Bright Yellow Lemon",
               "speech": "And a bright yellow LEMON! L-E-M-O-N, Lemon! Fresh and sunny! Super healthy!",
               "image_tag": "lemon",
@@ -6239,7 +6239,7 @@
             {
               "number": "1",
               "word": "GRAPES",
-              "display_title": "G - R - A - P - E - S : GRAPES",
+              "display_title": "GRAPES",
               "display_sub": "Juicy Sweet Purple Grapes",
               "speech": "Yum! Look at the juicy purple GRAPES! G-R-A-P-E-S, Grapes! Sweet bunch of purple fruit! Say Grapes!",
               "image_tag": "grapes",
@@ -6259,7 +6259,7 @@
             {
               "number": "2",
               "word": "PEACH",
-              "display_title": "P - E - A - C - H : PEACH",
+              "display_title": "PEACH",
               "display_sub": "Soft Fuzzy Pink Peach",
               "speech": "Here is a lovely soft PEACH! P-E-A-C-H, Peach! Sweet fuzzy pink cheeks! Delicious!",
               "image_tag": "peach",
@@ -6279,7 +6279,7 @@
             {
               "number": "3",
               "word": "CHERRY",
-              "display_title": "C - H - E - R - R - Y : CHERRY",
+              "display_title": "CHERRY",
               "display_sub": "Shiny Bright Red Cherries",
               "speech": "Look at the pair of shiny red CHERRIES! C-H-E-R-R-Y, Cherry! Bouncing together! Yum, yum!",
               "image_tag": "cherry",
@@ -6299,7 +6299,7 @@
             {
               "number": "4",
               "word": "LEMON",
-              "display_title": "L - E - M - O - N : LEMON",
+              "display_title": "LEMON",
               "display_sub": "Fresh Bright Yellow Lemon",
               "speech": "And a bright yellow LEMON! L-E-M-O-N, Lemon! Fresh and sunny! Super healthy!",
               "image_tag": "lemon",
@@ -6338,7 +6338,7 @@
             {
               "number": "1",
               "word": "BLUEBERRY",
-              "display_title": "B - L - U - E - B - E - R - R - Y : BLUEBERRY",
+              "display_title": "BLUEBERRY",
               "display_sub": "Tiny Sweet Round Blueberry",
               "speech": "Yum! Look at the tiny round BLUEBERRY! Sweet, juicy, and so delicious to pop in your mouth!",
               "image_tag": "blueberry",
@@ -6398,7 +6398,7 @@
             {
               "number": "4",
               "word": "WATERMELON",
-              "display_title": "W - A - T - E - R - M - E - L - O - N : WATERMELON",
+              "display_title": "WATERMELON",
               "display_sub": "Refreshing Big Watermelon",
               "speech": "And a juicy green WATERMELON! Crunchy, sweet, and full of cool water! Super healthy!",
               "image_tag": "watermelon",
@@ -6437,7 +6437,7 @@
             {
               "number": "1",
               "word": "BLUEBERRY",
-              "display_title": "B - L - U - E - B - E - R - R - Y : BLUEBERRY",
+              "display_title": "BLUEBERRY",
               "display_sub": "Tiny Sweet Round Blueberry",
               "speech": "Yum! Look at the tiny round BLUEBERRY! Sweet, juicy, and so delicious to pop in your mouth!",
               "image_tag": "blueberry",
@@ -6497,7 +6497,7 @@
             {
               "number": "4",
               "word": "WATERMELON",
-              "display_title": "W - A - T - E - R - M - E - L - O - N : WATERMELON",
+              "display_title": "WATERMELON",
               "display_sub": "Refreshing Big Watermelon",
               "speech": "And a juicy green WATERMELON! Crunchy, sweet, and full of cool water! Super healthy!",
               "image_tag": "watermelon",
@@ -6536,7 +6536,7 @@
             {
               "number": "1",
               "word": "MANGO",
-              "display_title": "M - A - N - G - O : MANGO",
+              "display_title": "MANGO",
               "display_sub": "Sweet Golden Ripe Mango",
               "speech": "Yum! A sweet golden MANGO! M-A-N-G-O, Mango! So soft and juicy! Say Mango!",
               "image_tag": "mango",
@@ -6556,7 +6556,7 @@
             {
               "number": "2",
               "word": "PINEAPPLE",
-              "display_title": "P - I - N - E - A - P - P - L - E : PINEAPPLE",
+              "display_title": "PINEAPPLE",
               "display_sub": "The Crowned Sweet Pineapple",
               "speech": "Look at the PINEAPPLE! P-I-N-E-A-P-P-L-E, Pineapple! Wearing a green crown!",
               "image_tag": "pineapple",
@@ -6576,7 +6576,7 @@
             {
               "number": "3",
               "word": "WATERMELON",
-              "display_title": "W - A - T - E - R - M - E - L - O - N : WATERMELON",
+              "display_title": "WATERMELON",
               "display_sub": "Juicy Refreshing Watermelon",
               "speech": "A big green WATERMELON! Crunchy, sweet, and full of cool water! Yum, yum!",
               "image_tag": "watermelon",
@@ -6596,7 +6596,7 @@
             {
               "number": "4",
               "word": "COCONUT",
-              "display_title": "C - O - C - O - N - U - T : COCONUT",
+              "display_title": "COCONUT",
               "display_sub": "Cool Tropical Island Coconut",
               "speech": "And a round COCONUT! C-O-C-O-N-U-T, Coconut! Cool coconut water! Delicious!",
               "image_tag": "coconut",
@@ -6635,7 +6635,7 @@
             {
               "number": "1",
               "word": "GRAPES",
-              "display_title": "G - R - A - P - E - S : GRAPES",
+              "display_title": "GRAPES",
               "display_sub": "Juicy Sweet Purple Grapes",
               "speech": "Yum! Look at the juicy purple GRAPES! G-R-A-P-E-S, Grapes! Sweet bunch of purple fruit! Say Grapes!",
               "image_tag": "grapes",
@@ -6655,7 +6655,7 @@
             {
               "number": "2",
               "word": "PEACH",
-              "display_title": "P - E - A - C - H : PEACH",
+              "display_title": "PEACH",
               "display_sub": "Soft Fuzzy Pink Peach",
               "speech": "Here is a lovely soft PEACH! P-E-A-C-H, Peach! Sweet fuzzy pink cheeks! Delicious!",
               "image_tag": "peach",
@@ -6675,7 +6675,7 @@
             {
               "number": "3",
               "word": "CHERRY",
-              "display_title": "C - H - E - R - R - Y : CHERRY",
+              "display_title": "CHERRY",
               "display_sub": "Shiny Bright Red Cherries",
               "speech": "Look at the pair of shiny red CHERRIES! C-H-E-R-R-Y, Cherry! Bouncing together! Yum, yum!",
               "image_tag": "cherry",
@@ -6695,7 +6695,7 @@
             {
               "number": "4",
               "word": "LEMON",
-              "display_title": "L - E - M - O - N : LEMON",
+              "display_title": "LEMON",
               "display_sub": "Fresh Bright Yellow Lemon",
               "speech": "And a bright yellow LEMON! L-E-M-O-N, Lemon! Fresh and sunny! Super healthy!",
               "image_tag": "lemon",
@@ -6734,7 +6734,7 @@
             {
               "number": "1",
               "word": "BLUEBERRY",
-              "display_title": "B - L - U - E - B - E - R - R - Y : BLUEBERRY",
+              "display_title": "BLUEBERRY",
               "display_sub": "Tiny Sweet Round Blueberry",
               "speech": "Yum! Look at the tiny round BLUEBERRY! Sweet, juicy, and so delicious to pop in your mouth!",
               "image_tag": "blueberry",
@@ -6794,7 +6794,7 @@
             {
               "number": "4",
               "word": "WATERMELON",
-              "display_title": "W - A - T - E - R - M - E - L - O - N : WATERMELON",
+              "display_title": "WATERMELON",
               "display_sub": "Refreshing Big Watermelon",
               "speech": "And a juicy green WATERMELON! Crunchy, sweet, and full of cool water! Super healthy!",
               "image_tag": "watermelon",

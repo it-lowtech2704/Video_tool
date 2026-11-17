@@ -516,11 +516,15 @@ class KidsCurriculumResearcher:
         }
         for i in range(4):
             w = next_unit["words"][i]
-            spelled = " - ".join(list(w))
+            if len(w) <= 4 and " " not in w:
+                spelled = " - ".join(list(w))
+                disp_title = f"{spelled} : {w}"
+            else:
+                disp_title = w.upper()
             sc_dict = {
                 "number": str(i + 1),
                 "word": w,
-                "display_title": f"{spelled} : {w}",
+                "display_title": disp_title,
                 "display_sub": next_unit["subs"][i],
                 "speech": next_unit["speeches"][i],
                 "image_tag": next_unit["tags"][i],
