@@ -544,56 +544,38 @@ class KidsMotionAnimator:
 
             # 6. Phụ đề nảy chữ Kinetic Typography (Alex Hormozi / TikTok Style với Anti-Overflow Guard)
             if words_data and sub_chunks:
-                # Tìm từ active
-                active_idx = 0
-                for wi, wd in enumerate(words_data):
-                    if wd["start"] <= t <= wd["end"]:
-                        active_idx = wi
-                        break
-                    elif t > wd["end"]:
-                        active_idx = wi
+                first_w_start = float(words_data[0]["start"])
+                last_w_end = float(words_data[-1]["end"])
+                # Chỉ hiển thị phụ đề khi giọng đọc thực sự phát âm (tránh hiện trước quá sớm hoặc đọng lại ở outro)
+                if (first_w_start - 0.20) <= t <= (last_w_end + 0.45):
+                    # Tìm từ active
+                    active_idx = 0
+                    for wi, wd in enumerate(words_data):
+                        if wd["start"] <= t <= wd["end"]:
+                            active_idx = wi
+                            break
+                        elif t > wd["end"]:
+                            active_idx = wi
 
-                # Tìm chunk chứa từ active
-                chunk_words = sub_chunks[0]
-                for c_cand in sub_chunks:
-                    g_indices = [x["global_idx"] for x in c_cand]
-                    if active_idx in g_indices:
-                        chunk_words = c_cand
-                        break
-                    elif g_indices and g_indices[-1] < active_idx:
-                        chunk_words = c_cand
+                    # Tìm chunk chứa từ active
+                    chunk_words = sub_chunks[0]
+                    for c_cand in sub_chunks:
+                        g_indices = [x["global_idx"] for x in c_cand]
+                        if active_idx in g_indices:
+                            chunk_words = c_cand
+                            break
+                        elif g_indices and g_indices[-1] < active_idx:
+                            chunk_words = c_cand
 
-                # Đo kích thước ban đầu với font chuẩn
-                MAX_SUB_W = 860  # Vùng an toàn: cách mép tối thiểu 110px mỗi bên
-                base_act_sz = 68
-                base_norm_sz = 54
-                sub_gap = 22
-                sc_pad_x = 34
+                    # Đo kích thước ban đầu với font chuẩn
+                    MAX_SUB_W = 860  # Vùng an toàn: cách mép tối thiểu 110px mỗi bên
+                    base_act_sz = 68
+                    base_norm_sz = 54
+                    sub_gap = 22
+                    sc_pad_x = 34
 
-                f_act = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], base_act_sz)
-                f_norm = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], base_norm_sz)
-
-                raw_words_w = 0
-                word_measurements = []
-                for w_info in chunk_words:
-                    is_active = (w_info["global_idx"] == active_idx)
-                    f_to_use = f_act if is_active else f_norm
-                    bb = draw.textbbox((0, 0), w_info["word"].upper(), font=f_to_use)
-                    w = bb[2] - bb[0]
-                    word_measurements.append((w_info, w, is_active))
-                    raw_words_w += w
-                raw_words_w += sub_gap * max(0, len(chunk_words) - 1)
-                total_box_w = raw_words_w + sc_pad_x * 2
-
-                # Co kích thước font nếu box vượt quá giới hạn an toàn 860px
-                if total_box_w > MAX_SUB_W:
-                    scale = (MAX_SUB_W - sc_pad_x * 2) / max(1, raw_words_w)
-                    scaled_act = max(36, int(base_act_sz * scale))
-                    scaled_norm = max(28, int(base_norm_sz * scale))
-                    sub_gap = max(12, int(sub_gap * scale))
-
-                    f_act = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], scaled_act)
-                    f_norm = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], scaled_norm)
+                    f_act = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], base_act_sz)
+                    f_norm = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], base_norm_sz)
 
                     raw_words_w = 0
                     word_measurements = []
@@ -607,29 +589,51 @@ class KidsMotionAnimator:
                     raw_words_w += sub_gap * max(0, len(chunk_words) - 1)
                     total_box_w = raw_words_w + sc_pad_x * 2
 
-                # Canh giữa và kẹp an toàn (Clamp Guard)
-                box_x0 = max(40, min(width - 40 - total_box_w, (width - total_box_w) // 2))
-                box_x1 = box_x0 + total_box_w
-                sc_y0 = sub_box_y - 64
-                sc_y1 = sub_box_y + 64
+                    # Co kích thước font nếu box vượt quá giới hạn an toàn 860px
+                    if total_box_w > MAX_SUB_W:
+                        scale = (MAX_SUB_W - sc_pad_x * 2) / max(1, raw_words_w)
+                        scaled_act = max(36, int(base_act_sz * scale))
+                        scaled_norm = max(28, int(base_norm_sz * scale))
+                        sub_gap = max(12, int(sub_gap * scale))
 
-                # Vẽ nền pill bo góc sang trọng
-                draw.rounded_rectangle([box_x0, sc_y0 + 5, box_x1, sc_y1 + 7], radius=32, fill=(0, 0, 0, 90))
-                draw.rounded_rectangle([box_x0, sc_y0, box_x1, sc_y1], radius=30, fill=(15, 23, 42, 210), outline=(255, 255, 255, 120), width=3)
+                        f_act = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], scaled_act)
+                        f_norm = cls._get_font(["segoeuib.ttf", "arialbd.ttf"], scaled_norm)
 
-                cur_w_x = box_x0 + sc_pad_x
-                for w_info, w, is_active in word_measurements:
-                    f_to_use = f_act if is_active else f_norm
-                    wx = cur_w_x + w // 2
-                    wy = sub_box_y
-                    text_str = w_info["word"].upper()
+                        raw_words_w = 0
+                        word_measurements = []
+                        for w_info in chunk_words:
+                            is_active = (w_info["global_idx"] == active_idx)
+                            f_to_use = f_act if is_active else f_norm
+                            bb = draw.textbbox((0, 0), w_info["word"].upper(), font=f_to_use)
+                            w = bb[2] - bb[0]
+                            word_measurements.append((w_info, w, is_active))
+                            raw_words_w += w
+                        raw_words_w += sub_gap * max(0, len(chunk_words) - 1)
+                        total_box_w = raw_words_w + sc_pad_x * 2
 
-                    if is_active:
-                        draw.text((wx, wy - 3), text_str, font=f_to_use, fill="#FFE600", stroke_width=8, stroke_fill="#000000", anchor="mm")
-                    else:
-                        draw.text((wx, wy), text_str, font=f_to_use, fill="#FFFFFF", stroke_width=6, stroke_fill="#1F2937", anchor="mm")
+                    # Canh giữa và kẹp an toàn (Clamp Guard)
+                    box_x0 = max(40, min(width - 40 - total_box_w, (width - total_box_w) // 2))
+                    box_x1 = box_x0 + total_box_w
+                    sc_y0 = sub_box_y - 64
+                    sc_y1 = sub_box_y + 64
 
-                    cur_w_x += w + sub_gap
+                    # Vẽ nền pill bo góc sang trọng
+                    draw.rounded_rectangle([box_x0, sc_y0 + 5, box_x1, sc_y1 + 7], radius=32, fill=(0, 0, 0, 90))
+                    draw.rounded_rectangle([box_x0, sc_y0, box_x1, sc_y1], radius=30, fill=(15, 23, 42, 210), outline=(255, 255, 255, 120), width=3)
+
+                    cur_w_x = box_x0 + sc_pad_x
+                    for w_info, w, is_active in word_measurements:
+                        f_to_use = f_act if is_active else f_norm
+                        wx = cur_w_x + w // 2
+                        wy = sub_box_y
+                        text_str = w_info["word"].upper()
+
+                        if is_active:
+                            draw.text((wx, wy - 3), text_str, font=f_to_use, fill="#FFE600", stroke_width=8, stroke_fill="#000000", anchor="mm")
+                        else:
+                            draw.text((wx, wy), text_str, font=f_to_use, fill="#FFFFFF", stroke_width=6, stroke_fill="#1F2937", anchor="mm")
+
+                        cur_w_x += w + sub_gap
 
             return np.array(frame.convert("RGB"))
 

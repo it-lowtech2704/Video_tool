@@ -58,33 +58,56 @@ class WhisperPhonicsAligner:
         """
         Phân tích file âm thanh và trả về danh sách từng từ kèm mốc thời gian:
         [{"word": "CAT", "start": 1.25, "end": 1.70}, ...]
-        Hỗ trợ prompt_text để định hướng Whisper không bị ảo giác (hallucination).
+        Chống lặp từ và hiện tượng ảo giác (hallucination loop):
+        - Tắt condition_on_previous_text=False để chống lặp từ giữa các segment.
+        - Không nạp toàn bộ prompt_text vào initial_prompt vì dễ gây loop khi gặp khoảng lặng âm thanh.
+        - Chuẩn hóa số học (1..10 -> ONE..TEN) để đồng bộ phụ đề.
+        - Hàng rào cắt tỉa (Pruning Guard) đối chiếu số từ với kịch bản chuẩn.
         """
         model = cls.get_model()
         if model is None or not audio_path.is_file():
             return []
 
+        DIGIT_MAP = {
+            "1": "ONE", "2": "TWO", "3": "THREE", "4": "FOUR", "5": "FIVE",
+            "6": "SIX", "7": "SEVEN", "8": "EIGHT", "9": "NINE", "10": "TEN"
+        }
+
         try:
             transcribe_kwargs = {
                 "word_timestamps": True,
                 "language": "en",
-                "fp16": False
+                "fp16": False,
+                "condition_on_previous_text": False,
+                "temperature": 0.0,
+                "no_speech_threshold": 0.5
             }
-            if prompt_text:
-                # Dùng prompt_text làm từ vựng định hướng chính xác từng chữ cái phonics
-                transcribe_kwargs["initial_prompt"] = str(prompt_text).strip()
 
             result = model.transcribe(str(audio_path), **transcribe_kwargs)
             words_info = []
             for segment in result.get("segments", []):
                 for w in segment.get("words", []):
-                    clean_w = re.sub(r'[^\w\d]', '', w.get("word", "")).strip().upper()
+                    raw_token = re.sub(r'[^\w\d]', '', w.get("word", "")).strip().upper()
+                    clean_w = DIGIT_MAP.get(raw_token, raw_token)
                     if clean_w:
                         words_info.append({
                             "word": clean_w,
-                            "start": round(w.get("start", 0.0), 3),
-                            "end": round(w.get("end", 0.0), 3)
+                            "start": round(float(w.get("start", 0.0)), 3),
+                            "end": round(float(w.get("end", 0.0)), 3)
                         })
+
+            # Hàng rào bảo vệ (Anti-Hallucination Guard): Nếu có kịch bản chuẩn (prompt_text)
+            # Chỉ áp dụng cắt tỉa khi kịch bản chứa đủ câu hoàn chỉnh (tối thiểu 4 từ)
+            if prompt_text and words_info:
+                expected_tokens = [
+                    DIGIT_MAP.get(re.sub(r'[^\w\d]', '', tok).strip().upper(), re.sub(r'[^\w\d]', '', tok).strip().upper())
+                    for tok in prompt_text.split()
+                    if re.sub(r'[^\w\d]', '', tok).strip()
+                ]
+                if len(expected_tokens) >= 4 and len(words_info) > len(expected_tokens):
+                    # Cắt tỉa các từ dư thừa bị Whisper ảo giác lặp lại ở khoảng lặng cuối audio
+                    words_info = words_info[:len(expected_tokens)]
+
             return words_info
         except Exception as e:
             print(f"  [!] Lỗi phân tích mốc thời gian Whisper: {e}")
@@ -110,8 +133,8 @@ class WhisperPhonicsAligner:
         if num_words == 0:
             return []
 
-        # 1. Thử lấy mốc từ Whisper nếu audio tồn tại (kèm prompt định hướng)
-        whisper_words = cls.align_audio_words(audio_path, prompt_text=display_title) if (audio_path and audio_path.is_file()) else []
+        # 1. Thử lấy mốc từ Whisper nếu audio tồn tại (lấy toàn bộ audio để tìm đúng vị trí từ khóa)
+        whisper_words = cls.align_audio_words(audio_path) if (audio_path and audio_path.is_file()) else []
 
         schedule = []
         t_start = 0.6
