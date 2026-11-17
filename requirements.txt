@@ -1,0 +1,32 @@
+# ==============================================================================
+# TOOL VIDEO AUTOMATION SYSTEM - REQUIREMENTS
+# Python 3.10+ (Recommended Python 3.11 - 3.14)
+# ==============================================================================
+
+# Core Video & Audio Composition
+moviepy>=2.0.0
+Pillow>=10.0.0
+numpy>=1.24.0
+imageio-ffmpeg>=0.5.0
+
+# Text-to-Speech (Natural Native Voices)
+edge-tts>=7.0.0
+
+# Speech Recognition & Word-level Timestamp Alignment (CPU Optimized)
+openai-whisper>=20231117
+
+# YouTube Data API v3 & Google Authentication
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.2.0
+
+# Environment & Configuration Management (.env)
+python-dotenv>=1.0.0
+
+# Local Automation Bridge Server (Chrome Extension API)
+fastapi>=0.110.0
+uvicorn>=0.30.0
+pydantic>=2.0.0
+
+# AI Script & Vision (Optional for AI Generation)
+google-genai>=0.1.0

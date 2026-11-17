@@ -1,0 +1,64 @@
+# ==============================================================================
+# GITIGNORE - TOOL VIDEO AUTOMATION
+# ==============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment Variables & Secrets (CRITICAL SECURITY)
+.env
+.env.local
+.env.*
+!.env.example
+
+# Google & YouTube OAuth2 Credentials (CRITICAL SECURITY)
+token.json
+client_secrets.json
+data/token.json
+data/client_secrets.json
+
+# Video & Heavy Media Outputs
+output/
+temp_build/
+*.mp4
+*.m4v
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3_temp
+
+# Backup & Temporary Files
+*.bak
+*.tmp
+*.temp
+
+# Scratch & Temporary Testing
+scratch/
+test_lab/outputs/
+test_lab/*.mp4
+test_lab/*.mp3
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+.gemini/
+*.sublime-project
+*.sublime-workspace
+
+# OS Generated Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Video Creator</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon">🎬</div>
+        <div class="brand-info">
+          <h2>AI Video Creator</h2>
+          <span class="badge-version">v1.0 Pro</span>
+        </div>
+      </div>
+      <div id="serverStatusPill" class="status-pill status-checking" title="Bấm để kiểm tra lại kết nối">
+        <span class="status-dot"></span>
+        <span class="status-text">Đang kết nối...</span>
+      </div>
+    </header>
+
+    <!-- Stepper Navigation -->
+    <nav class="stepper">
+      <div class="step-item active" data-step="1">
+        <span class="step-num">1</span>
+        <span class="step-label">Ý tưởng</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item" data-step="2">
+        <span class="step-num">2</span>
+        <span class="step-label">Duyệt kịch bản</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item" data-step="3">
+        <span class="step-num">3</span>
+        <span class="step-label">Xuất video</span>
+      </div>
+    </nav>
+
+    <!-- MAIN VIEWS -->
+    <main class="content-body">
+      <!-- ================= STEP 1: INPUT ================= -->
+      <section id="step1View" class="step-view active">
+        <div class="card">
+          <label class="field-label" for="rawTextInput">
+            <span>Nội dung / Ý tưởng video:</span>
+            <span class="hint">(Hoặc bôi đen chữ trên web rồi click chuột phải)</span>
+          </label>
+          <textarea id="rawTextInput" rows="5" placeholder="Dán nội dung bài báo, câu chuyện, mẹo vặt hoặc gõ bất kỳ chủ đề nào bạn muốn làm video..."></textarea>
+          
+          <div class="quick-actions">
+            <button id="btnGrabCurrentPage" class="btn-subtle" type="button">
+              📄 Lấy nhanh nội dung trang web hiện tại
+            </button>
+          </div>
+        </div>
+
+        <div class="card config-grid">
+          <!-- Tỉ lệ khung hình -->
+          <div class="form-group">
+            <label class="field-label">Tỉ lệ video:</label>
+            <div class="ratio-selector">
+              <label class="radio-card active">
+                <input type="radio" name="aspectRatio" value="9:16" checked>
+                <span class="radio-title">📱 Shorts / TikTok</span>
+                <span class="radio-desc">Dọc (9:16)</span>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="aspectRatio" value="16:9">
+                <span class="radio-title">🖥️ YouTube Chuẩn</span>
+                <span class="radio-desc">Ngang (16:9)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Phong cách hình ảnh -->
+          <div class="form-group">
+            <label class="field-label" for="styleSelect">Phong cách hình ảnh AI:</label>
+            <select id="styleSelect" class="form-select">
+              <option value="pixar" selected>🎨 3D Pixar Disney (Dễ thương, ấm áp)</option>
+              <option value="cinematic">🎥 Điện ảnh Cinematic 8K (Chân thực)</option>
+              <option value="anime">🌸 Anime Studio Ghibli (Mộng mơ)</option>
+              <option value="educational">📚 Minh họa giáo dục (Rực rỡ, sắc nét)</option>
+              <option value="cyberpunk">⚡ Cyberpunk Neon Sci-Fi (Tương lai)</option>
+            </select>
+          </div>
+
+          <!-- Giọng đọc -->
+          <div class="form-group">
+            <label class="field-label" for="voiceSelect">Giọng đọc thuyết minh (TTS):</label>
+            <select id="voiceSelect" class="form-select">
+              <option value="vi-VN-HoaiMyNeural" selected>🇻🇳 Hoài My (Nữ VN - Ngọt ngào, truyền cảm)</option>
+              <option value="vi-VN-NamMinhNeural">🇻🇳 Nam Minh (Nam VN - Trầm ấm, thời sự)</option>
+              <option value="en-US-AnaNeural">🇺🇸 Ana (Nữ Mỹ - Tươi vui, thiếu nhi)</option>
+              <option value="en-US-ChristopherNeural">🇺🇸 Christopher (Nam Mỹ - Tự nhiên, tài liệu)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="action-bar">
+          <button id="btnPlanScript" class="btn btn-primary btn-block">
+            <span class="btn-icon">✨</span> Phân Tích & Lên Kịch Bản
+          </button>
+        </div>
+      </section>
+
+      <!-- ================= STEP 2: SCENE REVIEW ================= -->
+      <section id="step2View" class="step-view">
+        <div class="review-header">
+          <div class="title-edit-group">
+            <label class="field-label" for="videoTitleInput">Tiêu đề video:</label>
+            <input type="text" id="videoTitleInput" class="form-input font-bold" placeholder="Tên video...">
+          </div>
+          <div class="review-meta-badge">
+            <span id="reviewRatioBadge" class="badge">9:16</span>
+            <span id="reviewSceneCountBadge" class="badge badge-accent">3 Cảnh</span>
+          </div>
+        </div>
+
+        <div id="scenesContainer" class="scenes-list">
+          <!-- Các scene cards sẽ được render tự động qua JS -->
+        </div>
+
+        <div class="add-scene-bar">
+          <button id="btnAddScene" class="btn-subtle" type="button">+ Thêm Phân Cảnh</button>
+        </div>
+
+        <div class="action-bar double-buttons">
+          <button id="btnBackToStep1" class="btn btn-secondary">← Quay lại</button>
+          <button id="btnStartRender" class="btn btn-primary btn-glow">
+            🚀 BẮT ĐẦU DỰNG VIDEO (1-CLICK)
+          </button>
+        </div>
+      </section>
+
+      <!-- ================= STEP 3: RENDER & PREVIEW ================= -->
+      <section id="step3View" class="step-view">
+        <div id="renderProgressCard" class="card render-card">
+          <div class="spinner-container">
+            <div class="video-render-spinner"></div>
+          </div>
+          <h3 id="renderStatusTitle" class="render-title">Đang khởi tạo dây chuyền sản xuất...</h3>
+          <p id="renderStatusMessage" class="render-desc">Hệ thống đang chuẩn bị tài nguyên...</p>
+          
+          <div class="progress-bar-container">
+            <div id="progressBarFill" class="progress-bar-fill" style="width: 0%;"></div>
+          </div>
+          <div class="progress-meta">
+            <span id="progressPercentText">0%</span>
+            <span class="powered-by">Local GPU & FFmpeg Engine</span>
+          </div>
+        </div>
+
+        <!-- Video Player Preview (khi render xong) -->
+        <div id="renderResultCard" class="card result-card hidden">
+          <div class="success-banner">
+            <span class="success-icon">🎉</span>
+            <div>
+              <h4>Video Đã Dựng Thành Công!</h4>
+              <p>Chất lượng cao, sẵn sàng đăng tải lên YouTube, Shorts, TikTok.</p>
+            </div>
+          </div>
+
+          <div class="player-wrapper">
+            <video id="videoPlayer" controls playsinline></video>
+          </div>
+
+          <div class="action-grid">
+            <button id="btnOpenFolder" class="btn btn-primary">
+              📂 Mở Thư Mục Chứa Video
+            </button>
+            <button id="btnResetAll" class="btn btn-secondary">
+              🔄 Tạo Video Khác
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Global Toast Notification -->
+    <div id="toastMessage" class="toast hidden"></div>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

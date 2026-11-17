@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids English Series - Dynamic Control Dashboard</title>
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Nạp sẵn dữ liệu tracker dạng JS để hỗ trợ chạy trực tiếp không cần server (file:/// protocol) -->
+    <script src="data/kids_series_tracker.js"></script>
+    <script src="kids_series_tracker.js"></script>
+
+    <style>
+        :root {
+            --bg: #0B0F19;
+            --bg-card: rgba(23, 32, 54, 0.72);
+            --border-card: rgba(255, 255, 255, 0.08);
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+            --text-dim: #64748B;
+            --primary: #8B5CF6;
+            --primary-glow: rgba(139, 92, 246, 0.28);
+            --pink-accent: #EC4899;
+            --accent: #F59E0B;
+            --success: #10B981;
+            --info: #0EA5E9;
+            --danger: #EF4444;
+            --gradient: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+            --gradient-emerald: linear-gradient(135deg, #10B981 0%, #059669 100%);
+            --glass: blur(16px);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            min-height: 100vh;
+            padding: 30px 24px;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(139, 92, 246, 0.18) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(236, 72, 153, 0.14) 0px, transparent 50%),
+                radial-gradient(at 50% 50%, rgba(14, 165, 233, 0.06) 0px, transparent 60%);
+            background-attachment: fixed;
+        }
+
+        .container { max-width: 1400px; margin: 0 auto; }
+
+        /* Header */
+        .dashboard-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid var(--border-card);
+        }
+
+        .brand-title h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.3rem;
+            font-weight: 800;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.6px;
+        }
+
+        .brand-title p {
+            color: var(--text-muted);
+            margin-top: 6px;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .sync-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 3px 12px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .sync-badge.live {
+            color: var(--success);
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+        }
+
+        .sync-badge.local {
+            color: var(--info);
+            background: rgba(14, 165, 233, 0.12);
+            border: 1px solid rgba(14, 165, 233, 0.35);
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: currentColor;
+            animation: pulse-dot 1.6s infinite ease-in-out;
+        }
+
+        @keyframes pulse-dot {
+            0% { transform: scale(0.9); opacity: 0.5; }
+            50% { transform: scale(1.3); opacity: 1; }
+            100% { transform: scale(0.9); opacity: 0.5; }
+        }
+
+        .header-metrics {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .metric-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: 16px;
+            padding: 14px 22px;
+            backdrop-filter: var(--glass);
+            text-align: center;
+            min-width: 110px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .metric-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(255, 255, 255, 0.16);
+        }
+
+        .metric-card .val {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.85rem;
+            font-weight: 800;
+            color: #FFFFFF;
+        }
+
+        .metric-card .lbl {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-top: 4px;
+        }
+
+        /* Banner Đang Render (In Progress) */
+        .processing-banner {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.22) 0%, rgba(234, 88, 12, 0.18) 100%);
+            border: 1px solid rgba(245, 158, 11, 0.6);
+            border-radius: 18px;
+            padding: 18px 24px;
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 25px;
+            box-shadow: 0 0 25px rgba(245, 158, 11, 0.25);
+            animation: pulse-border 2s infinite ease-in-out;
+        }
+
+        @keyframes pulse-border {
+            0% { box-shadow: 0 0 15px rgba(245, 158, 11, 0.2); }
+            50% { box-shadow: 0 0 30px rgba(245, 158, 11, 0.5); }
+            100% { box-shadow: 0 0 15px rgba(245, 158, 11, 0.2); }
+        }
+
+        .processing-spinner {
+            width: 36px;
+            height: 36px;
+            border: 4px solid rgba(245, 158, 11, 0.25);
+            border-top: 4px solid #F59E0B;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            flex-shrink: 0;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .processing-info .title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #FEF3C7;
+        }
+
+        .processing-info .sub {
+            font-size: 0.82rem;
+            color: #FDE68A;
+            margin-top: 4px;
+        }
+
+        /* Queue Banner */
+        .queue-banner {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.12) 0%, rgba(236, 72, 153, 0.08) 100%);
+            border: 1px solid rgba(139, 92, 246, 0.4);
+            border-radius: 18px;
+            padding: 18px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 25px;
+            backdrop-filter: var(--glass);
+        }
+
+        .queue-info h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .queue-info h3 strong {
+            color: #C4B5FD;
+        }
+
+        .queue-info p {
+            color: var(--text-muted);
+            font-size: 0.86rem;
+            margin-top: 4px;
+        }
+
+        .btn-trigger {
+            background: var(--gradient);
+            color: #FFFFFF;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            box-shadow: 0 4px 16px rgba(236, 72, 153, 0.35);
+            transition: all 0.2s ease;
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-trigger:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 22px rgba(236, 72, 153, 0.5);
+        }
+
+        /* Search & Filter Toolbar */
+        .toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 25px;
+        }
+
+        .search-box {
+            position: relative;
+            flex: 1;
+            max-width: 420px;
+            min-width: 260px;
+        }
+
+        .search-box input {
+            width: 100%;
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--border-card);
+            border-radius: 12px;
+            padding: 10px 16px 10px 38px;
+            color: #FFFFFF;
+            font-size: 0.88rem;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        .search-box input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px var(--primary-glow);
+        }
+
+        .search-box svg {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-dim);
+            pointer-events: none;
+        }
+
+        .filter-group {
+            display: flex;
+            gap: 8px;
+        }
+
+        .filter-chip {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-card);
+            color: var(--text-muted);
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 8px 14px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-chip:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: #FFFFFF;
+        }
+
+        .filter-chip.active {
+            background: var(--primary);
+            color: #FFFFFF;
+            border-color: var(--primary);
+            box-shadow: 0 2px 10px var(--primary-glow);
+        }
+
+        /* Layout Grid */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: 28px;
+            align-items: start;
+        }
+
+        .series-list {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        /* Series Card */
+        .series-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: 20px;
+            padding: 24px;
+            backdrop-filter: var(--glass);
+            transition: all 0.25s ease;
+        }
+
+        .series-card:hover {
+            border-color: rgba(255, 255, 255, 0.14);
+        }
+
+        .series-card.active-rotation {
+            border-color: #A78BFA;
+            box-shadow: 0 0 24px rgba(139, 92, 246, 0.25);
+        }
+
+        .series-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 16px;
+        }
+
+        .series-title-group h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #FFFFFF;
+        }
+
+        .series-desc {
+            color: var(--text-muted);
+            font-size: 0.86rem;
+            margin-top: 4px;
+        }
+
+        .active-tag {
+            background: rgba(139, 92, 246, 0.22);
+            color: #C4B5FD;
+            border: 1px solid rgba(139, 92, 246, 0.5);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+
+        .progress-wrapper { margin-bottom: 18px; }
+
+        .progress-bar-bg {
+            background: rgba(255, 255, 255, 0.06);
+            height: 7px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 8px;
+        }
+
+        .progress-bar-fill {
+            background: var(--gradient);
+            height: 100%;
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+
+        .progress-stats {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.76rem;
+            color: var(--text-muted);
+        }
+
+        .episodes-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .ep-item {
+            background: rgba(15, 23, 42, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 14px;
+            padding: 12px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            transition: all 0.2s ease;
+        }
+
+        .ep-item:hover {
+            background: rgba(15, 23, 42, 0.8);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .ep-item.ep-done {
+            border-left: 3px solid var(--success);
+        }
+
+        .ep-item.ep-in-progress {
+            border-left: 3px solid var(--accent);
+            background: rgba(245, 158, 11, 0.07);
+        }
+
+        .ep-info { flex: 1; }
+
+        .ep-title-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .ep-num {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #A78BFA;
+            background: rgba(139, 92, 246, 0.15);
+            padding: 2px 7px;
+            border-radius: 6px;
+        }
+
+        .ep-title {
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: #F1F5F9;
+        }
+
+        .ep-tags {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        .ep-tag-pill {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2px 7px;
+            border-radius: 4px;
+            color: #CBD5E1;
+            font-size: 0.72rem;
+        }
+
+        .ep-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
+            flex-wrap: wrap;
+        }
+
+        .status-badge {
+            font-size: 0.68rem;
+            font-weight: 700;
+            padding: 5px 9px;
+            border-radius: 8px;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+
+        .badge-done {
+            background: rgba(16, 185, 129, 0.15);
+            color: #10B981;
+            border: 1px solid rgba(16, 185, 129, 0.35);
+        }
+
+        .badge-pending {
+            background: rgba(148, 163, 184, 0.1);
+            color: #94A3B8;
+            border: 1px solid rgba(148, 163, 184, 0.2);
+        }
+
+        .badge-in-progress {
+            background: rgba(245, 158, 11, 0.2);
+            color: #F59E0B;
+            border: 1px solid rgba(245, 158, 11, 0.6);
+            animation: pulse-badge 1.5s infinite ease-in-out;
+        }
+
+        @keyframes pulse-badge {
+            0% { transform: scale(0.97); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(0.97); }
+        }
+
+        .btn-action {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 6px 11px;
+            border-radius: 8px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+            border: none;
+        }
+
+        .btn-play {
+            background: rgba(139, 92, 246, 0.18);
+            color: #C4B5FD;
+            border: 1px solid rgba(139, 92, 246, 0.35);
+        }
+        .btn-play:hover {
+            background: rgba(139, 92, 246, 0.35);
+            color: #FFFFFF;
+        }
+
+        .btn-youtube {
+            background: rgba(239, 68, 68, 0.15);
+            color: #F87171;
+            border: 1px solid rgba(239, 68, 68, 0.35);
+        }
+        .btn-youtube:hover {
+            background: rgba(239, 68, 68, 0.3);
+            color: #FFFFFF;
+        }
+
+        .btn-seo {
+            background: rgba(14, 165, 233, 0.15);
+            color: #38BDF8;
+            border: 1px solid rgba(14, 165, 233, 0.35);
+        }
+        .btn-seo:hover {
+            background: rgba(14, 165, 233, 0.3);
+            color: #FFFFFF;
+        }
+
+        /* Right Sticky Preview Box */
+        .preview-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: 20px;
+            padding: 24px;
+            backdrop-filter: var(--glass);
+            position: sticky;
+            top: 25px;
+        }
+
+        .preview-box h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            background: #000000;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            aspect-ratio: 9/16;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+        }
+
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .video-info-card {
+            margin-top: 14px;
+            padding: 12px 14px;
+            border-radius: 12px;
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--border-card);
+        }
+
+        .video-label {
+            font-size: 0.9rem;
+            color: #F8FAFC;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        .video-meta-sub {
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+            word-break: break-all;
+        }
+
+        .launcher-box {
+            margin-top: 16px;
+            padding: 14px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        .launcher-box strong { color: #F8FAFC; }
+
+        .badge-file {
+            font-family: monospace;
+            background: rgba(0, 0, 0, 0.35);
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #C4B5FD;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* SEO Modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(8px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            padding: 20px;
+        }
+
+        .modal-card {
+            background: #111827;
+            border: 1px solid rgba(139, 92, 246, 0.4);
+            border-radius: 20px;
+            max-width: 650px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 24px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .modal-header h3 {
+            font-family: 'Outfit', sans-serif;
+            color: #FFFFFF;
+            font-size: 1.25rem;
+        }
+
+        .btn-close {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 4px 8px;
+            border-radius: 6px;
+            line-height: 1;
+        }
+        .btn-close:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.1); }
+
+        .seo-field {
+            margin-bottom: 18px;
+            position: relative;
+        }
+
+        .seo-field-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+
+        .seo-label {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #38BDF8;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-copy {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #FFFFFF;
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 3px 9px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .btn-copy:hover { background: rgba(255, 255, 255, 0.22); }
+
+        .seo-content-box {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            padding: 12px;
+            font-size: 0.85rem;
+            color: #E2E8F0;
+            white-space: pre-wrap;
+            max-height: 160px;
+            overflow-y: auto;
+            line-height: 1.5;
+        }
+
+        /* Fallback Dropzone */
+        .dropzone-box {
+            background: rgba(139, 92, 246, 0.08);
+            border: 2px dashed rgba(139, 92, 246, 0.4);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 25px;
+            display: none;
+        }
+
+        .dropzone-box.active {
+            border-color: var(--pink-accent);
+            background: rgba(236, 72, 153, 0.12);
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #10B981;
+            color: #FFFFFF;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.88rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            z-index: 10000;
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 992px) {
+            .dashboard-grid { grid-template-columns: 1fr; }
+            .preview-box { position: static; order: -1; }
+            .video-container { max-width: 340px; margin: 0 auto; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="brand-title">
+                <h1>Kids English Series Dashboard</h1>
+                <p>
+                    <span>Hệ Thống Tự Động Sản Xuất Video Học Tiếng Anh Cho Bé (Mỗi Ngày 1 Video)</span>
+                    <span id="syncBadge" class="sync-badge local"><span class="pulse-dot"></span> LOCAL SYNC</span>
+                </p>
+            </div>
+            <div class="header-metrics" id="headerMetrics"></div>
+        </header>
+
+        <!-- Dropzone dự phòng (Chỉ hiển thị khi không tìm thấy file tracker) -->
+        <div id="dropzoneBox" class="dropzone-box">
+            <h4 style="color:#C4B5FD; margin-bottom:8px;">📂 Kéo thả file kids_series_tracker.json vào đây để nạp dữ liệu</h4>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:14px;">Hoặc bấm nút bên dưới để chọn file thủ công</p>
+            <input type="file" id="filePicker" accept=".json" style="display:none;" onchange="handleFileSelect(event)">
+            <button class="btn-action btn-play" onclick="document.getElementById('filePicker').click()">Chọn file tracker.json</button>
+        </div>
+
+        <!-- Live In-Progress Processing Banner -->
+        <div id="processingBanner"></div>
+
+        <!-- Queue Banner & 1-Click Trigger -->
+        <div id="queueBanner"></div>
+
+        <!-- Toolbar: Search & Filter -->
+        <div class="toolbar">
+            <div class="search-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="text" id="searchInput" placeholder="Tìm kiếm series, bài học, từ vựng (ví dụ: cat, numbers, animals)..." oninput="applyFilters()">
+            </div>
+            <div class="filter-group">
+                <button class="filter-chip active" data-filter="all" onclick="setFilter('all', this)">Tất Cả</button>
+                <button class="filter-chip" data-filter="done" onclick="setFilter('done', this)">✓ Đã Xong</button>
+                <button class="filter-chip" data-filter="pending" onclick="setFilter('pending', this)">⏳ Đang Chờ</button>
+            </div>
+        </div>
+
+        <!-- Main Grid -->
+        <div class="dashboard-grid">
+            <!-- Left: Dynamic Series List -->
+            <div class="series-list" id="seriesContainer">
+                <div style="text-align:center; padding: 50px; color: var(--text-muted);">
+                    Đang nạp dữ liệu từ tracker...
+                </div>
+            </div>
+
+            <!-- Right: Interactive Video Player -->
+            <div class="preview-box">
+                <h3>
+                    <span>🎬 Trình Phát Xem Trước</span>
+                    <span id="playerBadge" style="font-size:0.75rem; color:#A78BFA; font-weight:normal;">9:16 Shorts</span>
+                </h3>
+                
+                <div class="video-container">
+                    <video id="mainVideoPlayer" controls playsinline>
+                        <source id="videoSource" src="" type="video/mp4">
+                        Trình duyệt không hỗ trợ xem video trực tiếp.
+                    </video>
+                </div>
+
+                <div class="video-info-card">
+                    <div class="video-label" id="playingTitle">Chưa chọn video nào</div>
+                    <div class="video-meta-sub" id="playingSub">Bấm nút ▶ Play ở danh sách bên cạnh để xem tập tương ứng</div>
+                </div>
+
+                <div class="launcher-box">
+                    <strong>HƯỚNG DẪN VẬN HÀNH TIỆN LỢI:</strong><br><br>
+                    1. <b>Sản xuất tức thì (1 Chạm):</b> Nhấp đúp file <span class="badge-file">CHAY_VIDEO_HOM_NAY.bat</span> ở màn hình Desktop. Hệ thống sẽ tự chạy và mở video khi xong!<br><br>
+                    2. <b>Lịch Chạy Tự Động 24/7:</b> Đã cài Task Scheduler chạy đúng <b>18:00</b> và <b>00:00</b> hàng ngày theo khung giờ vàng trẻ em Mỹ.<br><br>
+                    3. <b>Dữ Liệu Động 100%:</b> Toàn bộ giao diện được render động hoàn toàn từ <span class="badge-file">kids_series_tracker.json</span>.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEO Kit Modal -->
+    <div class="modal-overlay" id="seoModal" onclick="closeSeoModal(event)">
+        <div class="modal-card" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <h3 id="modalTitle">Bộ Dữ Liệu SEO YouTube Shorts</h3>
+                <button class="btn-close" onclick="closeSeoModal()">&times;</button>
+            </div>
+            <div class="seo-field">
+                <div class="seo-field-header">
+                    <span class="seo-label">1. Tiêu Đề Video (Title)</span>
+                    <button class="btn-copy" onclick="copyField('modalTitleContent')">📋 Copy</button>
+                </div>
+                <div class="seo-content-box" id="modalTitleContent"></div>
+            </div>
+            <div class="seo-field">
+                <div class="seo-field-header">
+                    <span class="seo-label">2. Mô Tả Video (Description)</span>
+                    <button class="btn-copy" onclick="copyField('modalDescContent')">📋 Copy</button>
+                </div>
+                <div class="seo-content-box" id="modalDescContent"></div>
+            </div>
+            <div class="seo-field">
+                <div class="seo-field-header">
+                    <span class="seo-label">3. Thẻ Từ Khóa (Tags)</span>
+                    <button class="btn-copy" onclick="copyField('modalTagsContent')">📋 Copy</button>
+                </div>
+                <div class="seo-content-box" id="modalTagsContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">✓ Đã sao chép vào bộ nhớ tạm!</div>
+
+    <script>
+        let currentTrackerData = null;
+        let lastPlayedVideo = null;
+        let currentFilter = 'all';
+        let searchQuery = '';
+
+        // Tự động tải dữ liệu từ tracker: ưu tiên HTTP fetch, fallback sang kids_series_tracker.js (window.TRACKER_DATA)
+        async function fetchTrackerData() {
+            // 1. Thử tải qua HTTP fetch nếu đang chạy server cục bộ
+            if (window.location.protocol.startsWith('http')) {
+                for (const url of ['data/kids_series_tracker.json', 'kids_series_tracker.json']) {
+                    try {
+                        const res = await fetch(url + '?t=' + Date.now());
+                        if (res.ok) {
+                            const json = await res.json();
+                            updateSyncBadge(true);
+                            return json;
+                        }
+                    } catch (e) {}
+                }
+            }
+
+            // 2. Chạy dưới giao thức file:/// hoặc fetch lỗi: lấy từ window.TRACKER_DATA (từ file kids_series_tracker.js)
+            if (window.TRACKER_DATA) {
+                updateSyncBadge(false);
+                return window.TRACKER_DATA;
+            }
+
+            // 3. Fallback thử fetch lại không có param
+            try {
+                const res = await fetch('kids_series_tracker.json');
+                if (res.ok) {
+                    const json = await res.json();
+                    updateSyncBadge(true);
+                    return json;
+                }
+            } catch (e) {}
+
+            return null;
+        }
+
+        function updateSyncBadge(isLiveHttp) {
+            const badge = document.getElementById('syncBadge');
+            if (!badge) return;
+            if (isLiveHttp) {
+                badge.className = 'sync-badge live';
+                badge.innerHTML = '<span class="pulse-dot"></span> LIVE HTTP SYNC';
+            } else {
+                badge.className = 'sync-badge local';
+                badge.innerHTML = '<span class="pulse-dot"></span> LOCAL SYNC (AUTO)';
+            }
+        }
+
+        // Render toàn bộ giao diện từ JSON Tracker
+        function renderDashboard(data) {
+            if (!data) {
+                document.getElementById('dropzoneBox').style.display = 'block';
+                return;
+            }
+            document.getElementById('dropzoneBox').style.display = 'none';
+            currentTrackerData = data;
+
+            const order = data.categories_order || [];
+            const seriesMap = data.series || {};
+            const pointer = data.current_category_pointer || 0;
+            const currentProcessing = data.current_processing || null;
+
+            let totalEps = 0;
+            let doneEps = 0;
+            let firstPlayableVideo = null;
+            let firstPlayableTitle = '';
+            let firstPlayableSub = '';
+
+            // 1. Render Series List
+            const seriesContainer = document.getElementById('seriesContainer');
+            let seriesHtml = '';
+
+            order.forEach((catId, idx) => {
+                const s = seriesMap[catId] || {};
+                const isCurrentRotation = (idx === pointer);
+                const episodes = s.episodes || [];
+                const sTotal = episodes.length;
+                const sDone = episodes.filter(e => e.status === 'done').length;
+                const sPct = sTotal > 0 ? Math.round((sDone / sTotal) * 100) : 0;
+
+                totalEps += sTotal;
+                doneEps += sDone;
+
+                // Lọc tập theo filter và search query
+                const filteredEpisodes = episodes.filter(ep => {
+                    const status = ep.status || 'pending';
+                    if (currentFilter === 'done' && status !== 'done') return false;
+                    if (currentFilter === 'pending' && status === 'done') return false;
+
+                    if (searchQuery) {
+                        const q = searchQuery.toLowerCase();
+                        const titleMatch = (ep.title || '').toLowerCase().includes(q);
+                        const seriesMatch = (s.display_name || '').toLowerCase().includes(q);
+                        const wordsMatch = (ep.scenes || []).some(sc => (sc.word || '').toLowerCase().includes(q));
+                        if (!titleMatch && !seriesMatch && !wordsMatch) return false;
+                    }
+                    return true;
+                });
+
+                if (filteredEpisodes.length === 0 && (searchQuery || currentFilter !== 'all')) {
+                    return; // Ẩn series nếu không có tập nào khớp bộ lọc
+                }
+
+                let episodesHtml = '';
+                filteredEpisodes.forEach(ep => {
+                    const status = ep.status || 'pending';
+                    const isDone = (status === 'done');
+                    const isInProgress = (status === 'in_progress');
+                    const isPendingUpload = (status === 'pending_upload');
+                    const isFailed = (status === 'failed');
+
+                    let badgeCls = 'badge-pending';
+                    let badgeTxt = 'PENDING';
+                    if (isDone) { badgeCls = 'badge-done'; badgeTxt = '✓ DONE'; }
+                    else if (isInProgress) { badgeCls = 'badge-in-progress'; badgeTxt = '⚡ IN PROGRESS'; }
+                    else if (isPendingUpload) { badgeCls = 'badge-in-progress'; badgeTxt = '🔄 PENDING UPLOAD'; }
+                    else if (isFailed) { badgeCls = 'badge-failed'; badgeTxt = '⚠️ FAILED'; }
+
+                    const wordsPills = (ep.scenes || [])
+                        .map(sc => sc.word ? `<span class="ep-tag-pill">${escapeHtml(sc.word)}</span>` : '')
+                        .filter(Boolean)
+                        .join('');
+
+                    const videoRelPath = ep.output_path || `${s.folder || 'output'}/${ep.filename || ''}`;
+                    const ytUrl = ep.youtube_video_url || '';
+
+                    if (isDone && !firstPlayableVideo && videoRelPath) {
+                        firstPlayableVideo = videoRelPath;
+                        firstPlayableTitle = `${s.display_name || catId} - ${ep.title}`;
+                        firstPlayableSub = `Tập ${ep.episode} • Xuất bản: ${ep.completed_at ? new Date(ep.completed_at).toLocaleDateString('vi-VN') : 'Đã xong'}`;
+                    }
+
+                    let actionsHtml = `<span class="status-badge ${badgeCls}">${badgeTxt}</span>`;
+
+                    if (isDone) {
+                        actionsHtml += `
+                            <button class="btn-action btn-play" onclick="playVideo('${escapeJs(videoRelPath.replace(/\\/g, '/'))}', '${escapeJs(s.display_name || catId)} - ${escapeJs(ep.title)}', 'Tập ${ep.episode} • File: ${escapeJs(videoRelPath)}')">
+                                ▶ Play
+                            </button>
+                        `;
+                    }
+
+                    if (ytUrl) {
+                        actionsHtml += `
+                            <a class="btn-action btn-youtube" href="${ytUrl}" target="_blank">
+                                📺 YouTube
+                            </a>
+                        `;
+                    }
+
+                    if (isDone || ep.youtube_title) {
+                        actionsHtml += `
+                            <button class="btn-action btn-seo" onclick="openSeoModal('${escapeJs(catId)}', ${ep.episode})">
+                                📝 SEO Kit
+                            </button>
+                        `;
+                    }
+
+                    episodesHtml += `
+                        <div class="ep-item ${isDone ? 'ep-done' : ''} ${isInProgress ? 'ep-in-progress' : ''}">
+                            <div class="ep-info">
+                                <div class="ep-title-row">
+                                    <span class="ep-num">EP ${ep.episode}</span>
+                                    <span class="ep-title">${escapeHtml(ep.title)}</span>
+                                </div>
+                                ${wordsPills ? `<div class="ep-tags">Từ vựng: ${wordsPills}</div>` : ''}
+                            </div>
+                            <div class="ep-actions">
+                                ${actionsHtml}
+                            </div>
+                        </div>
+                    `;
+                });
+
+                seriesHtml += `
+                    <div class="series-card ${isCurrentRotation ? 'active-rotation' : ''}">
+                        <div class="series-card-header">
+                            <div class="series-title-group">
+                                <h2>${escapeHtml(s.display_name || catId)}</h2>
+                                <p class="series-desc">${escapeHtml(s.description || '')}</p>
+                            </div>
+                            ${isCurrentRotation ? '<span class="active-tag">LƯỢT KẾ TIẾP</span>' : ''}
+                        </div>
+                        <div class="progress-wrapper">
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: ${sPct}%;"></div>
+                            </div>
+                            <div class="progress-stats">
+                                <span>${sDone}/${sTotal} Tập Hoàn Thành</span>
+                                <span>${sPct}%</span>
+                            </div>
+                        </div>
+                        <div class="episodes-list">
+                            ${episodesHtml || '<div style="color:var(--text-dim); font-size:0.85rem; padding:8px;">Không có tập nào khớp bộ lọc.</div>'}
+                        </div>
+                    </div>
+                `;
+            });
+
+            seriesContainer.innerHTML = seriesHtml || '<div style="text-align:center; padding: 40px; color: var(--text-muted);">Không tìm thấy tập nào khớp với từ khóa tìm kiếm.</div>';
+
+            // 2. Render Header Metrics
+            const overallPct = totalEps > 0 ? Math.round((doneEps / totalEps) * 100) : 0;
+            document.getElementById('headerMetrics').innerHTML = `
+                <div class="metric-card">
+                    <div class="val">${doneEps}/${totalEps}</div>
+                    <div class="lbl">Tập Hoàn Thành</div>
+                </div>
+                <div class="metric-card">
+                    <div class="val">${overallPct}%</div>
+                    <div class="lbl">Tiến Độ Tổng</div>
+                </div>
+                <div class="metric-card">
+                    <div class="val">${order.length}</div>
+                    <div class="lbl">Playlists</div>
+                </div>
+            `;
+
+            // 3. Render In-Progress Banner
+            const processingContainer = document.getElementById('processingBanner');
+            if (currentProcessing && currentProcessing.title) {
+                const startTime = currentProcessing.started_at ? new Date(currentProcessing.started_at).toLocaleTimeString('vi-VN') : 'vừa xong';
+                processingContainer.innerHTML = `
+                    <div class="processing-banner">
+                        <div class="processing-spinner"></div>
+                        <div class="processing-info">
+                            <div class="title">
+                                ⚡ HỆ THỐNG ĐANG TỰ ĐỘNG SẢN XUẤT VIDEO: ${escapeHtml(currentProcessing.series_name)} - Tập ${currentProcessing.episode}: "${escapeHtml(currentProcessing.title)}"
+                            </div>
+                            <div class="sub">
+                                Bắt đầu lúc: ${startTime} • Đang kết xuất hoạt hình 2.5D, đồng bộ âm thanh bản xứ và chuẩn bị xuất bản...
+                            </div>
+                        </div>
+                    </div>
+                `;
+            } else {
+                processingContainer.innerHTML = '';
+            }
+
+            // 4. Render Queue Banner
+            const nextCatId = order[pointer] || '';
+            const nextSeries = seriesMap[nextCatId] || {};
+            const nextEp = (nextSeries.episodes || []).find(e => e.status === 'pending') || (nextSeries.episodes || [])[0] || {};
+
+            document.getElementById('queueBanner').innerHTML = `
+                <div class="queue-banner">
+                    <div class="queue-info">
+                        <h3><span>📍</span> LƯỢT QUAY VÒNG TIẾP THEO: <strong>${escapeHtml(nextSeries.display_name || nextCatId)}</strong> (Tập ${nextEp.episode || 1}: ${escapeHtml(nextEp.title || '')})</h3>
+                        <p>Lịch hẹn tự động kế tiếp: Đúng 18:00 và 00:00 hàng ngày (Giờ vàng trẻ em Mỹ) • Hoặc bấm tạo ngay bên dưới</p>
+                    </div>
+                    <button class="btn-trigger" onclick="triggerManualRun()">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                        Tạo Video Tập Này Ngay
+                    </button>
+                </div>
+            `;
+
+            // 5. Default Video in Player (nếu chưa có video nào được chọn)
+            if (!lastPlayedVideo && firstPlayableVideo) {
+                playVideo(firstPlayableVideo.replace(/\\/g, '/'), firstPlayableTitle, firstPlayableSub);
+            }
+        }
+
+        // Video Player Controller
+        function playVideo(videoPath, title, subtitle) {
+            const player = document.getElementById('mainVideoPlayer');
+            const titleLabel = document.getElementById('playingTitle');
+            const subLabel = document.getElementById('playingSub');
+            
+            lastPlayedVideo = videoPath;
+            titleLabel.innerText = title;
+            if (subtitle) subLabel.innerText = subtitle;
+
+            player.src = videoPath;
+            player.load();
+            player.play().catch(() => {});
+        }
+
+        // Trigger manual batch run via UI
+        function triggerManualRun() {
+            if (window.location.protocol.startsWith('http')) {
+                fetch('/api/render-next', { method: 'POST' })
+                .then(r => r.json())
+                .then(d => {
+                    showToast('🚀 Đã kích hoạt sản xuất! Vui lòng theo dõi tiến trình.');
+                })
+                .catch(e => {
+                    alert('💡 Hãy nhấp đúp file [CHAY_VIDEO_HOM_NAY.bat] ngoài Desktop để sản xuất tập này ngay lập tức!');
+                });
+            } else {
+                alert('💡 Bạn chỉ cần nhấp đúp chuột vào file [CHAY_VIDEO_HOM_NAY.bat] ngoài màn hình Desktop để sản xuất tập này ngay lập tức!');
+            }
+        }
+
+        // Search & Filter Controllers
+        function setFilter(type, elem) {
+            currentFilter = type;
+            document.querySelectorAll('.filter-chip').forEach(btn => btn.classList.remove('active'));
+            elem.classList.add('active');
+            renderDashboard(currentTrackerData);
+        }
+
+        function applyFilters() {
+            searchQuery = document.getElementById('searchInput').value.trim();
+            renderDashboard(currentTrackerData);
+        }
+
+        // SEO Kit Modal Controller
+        function openSeoModal(catId, epNum) {
+            if (!currentTrackerData) return;
+            const s = (currentTrackerData.series || {})[catId] || {};
+            const ep = (s.episodes || []).find(e => e.episode === epNum);
+            if (!ep) return;
+
+            document.getElementById('modalTitle').innerText = `Bộ Dữ Liệu SEO: ${s.display_name} - Tập ${ep.episode}`;
+            document.getElementById('modalTitleContent').innerText = ep.youtube_title || `${ep.title} for Kids | English Vocabulary #Shorts`;
+
+            const wordsList = (ep.scenes || []).map(sc => sc.word).filter(Boolean).join(', ');
+            const desc = `Learn ${s.display_name} in English! 🌟\n\nIn this fun short, toddlers & preschool kids will learn: ${wordsList}!\nWatch cute 3D characters, hear phonics, and repeat American English vocabulary!\n\n#shorts #youtubeshorts #kidslearning #preschool #toddlerlearning #learnenglish`;
+            document.getElementById('modalDescContent').innerText = desc;
+
+            const tags = `${(s.display_name || '').toLowerCase()}, learn english for kids, english for toddlers, vocabulary phonics, preschool words, youtube kids`;
+            document.getElementById('modalTagsContent').innerText = tags;
+
+            document.getElementById('seoModal').style.display = 'flex';
+        }
+
+        function closeSeoModal(e) {
+            if (!e || e.target.id === 'seoModal' || e.target.classList.contains('btn-close')) {
+                document.getElementById('seoModal').style.display = 'none';
+            }
+        }
+
+        function copyField(elementId) {
+            const text = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                showToast('✓ Đã sao chép nội dung vào bộ nhớ tạm!');
+            }).catch(() => {
+                showToast('Vui lòng bôi đen và sao chép thủ công.');
+            });
+        }
+
+        function showToast(msg) {
+            const t = document.getElementById('toast');
+            t.innerText = msg;
+            t.style.display = 'block';
+            setTimeout(() => { t.style.display = 'none'; }, 2500);
+        }
+
+        function handleFileSelect(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (event) => {
+                try {
+                    const parsed = JSON.parse(event.target.result);
+                    renderDashboard(parsed);
+                    showToast('✓ Đã nạp dữ liệu từ file thành công!');
+                } catch (err) {
+                    alert('Lỗi đọc file JSON: ' + err);
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return String(str).replace(/[&<>"']/g, function(m) {
+                return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m];
+            });
+        }
+
+        function escapeJs(str) {
+            if (!str) return '';
+            return String(str).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+        }
+
+        // Khởi tạo và thiết lập chu kỳ thăm dò thời gian thực (Polling mỗi 3 giây khi chạy trên máy chủ)
+        async function init() {
+            const data = await fetchTrackerData();
+            if (data) {
+                renderDashboard(data);
+            }
+
+            // Real-time live polling khi chạy qua HTTP
+            if (window.location.protocol.startsWith('http')) {
+                setInterval(async () => {
+                    const refreshedData = await fetchTrackerData();
+                    if (refreshedData && JSON.stringify(refreshedData) !== JSON.stringify(currentTrackerData)) {
+                        renderDashboard(refreshedData);
+                    }
+                }, 3000);
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+{
+  "version": "1.0",
+  "series_title": "Smart Thinker - Tâm Lý Học & Phát Triển Bản Thân",
+  "default_voice": "vi-VN-NamMinhNeural",
+  "topics": [
+    {
+      "id": "5_second_rule",
+      "title": "Quy tắc 5 giây đánh bại sự trì hoãn",
+      "header_tag": "TÂM LÝ HỌC HÀNH VI · QUY TẮC 5 GIÂY",
+      "output_filename": "stickman_5_second_rule.mp4",
+      "status": "done",
+      "scenes": [
+        {
+          "scene_index": 1,
+          "arm_pose": "coffee",
+          "voice_text": "Tại sao bạn biết mình cần làm việc hay học bài, nhưng ngón tay vẫn vô thức lướt mạng xã hội suốt hai tiếng đồng hồ?",
+          "subtitles": [
+            {"start_pct": 0.0, "end_pct": 0.45, "text": "TẠI SAO BẠN BIẾT CẦN LÀM VIỆC"},
+            {"start_pct": 0.45, "end_pct": 1.0, "text": "NHƯNG VẪN LƯỚT MẠNG 2 TIẾNG?"}
+          ],
+          "cards": [
+            {
+              "type": "dual_top",
+              "title": "Ý ĐỊNH BẢN THÂN",
+              "theme": "success",
+              "lines": [
+                "• Bắt đầu làm việc nghiêm túc ngay",
+                "• Học tập, tập gym, phát triển bản thân"
+              ],
+              "badge": "MỤC TIÊU ĐẦY QUYẾT TÂM",
+              "appear_t": 0.8
+            },
+            {
+              "type": "dual_bottom",
+              "title": "THỰC TẾ DIỄN RA",
+              "theme": "danger",
+              "lines": [
+                "• Lướt Reels, TikTok suốt 2 tiếng",
+                "• Ngón tay trượt vô thức trong vô vọng"
+              ],
+              "badge": "MẤT TẬP TRUNG HOÀN TOÀN",
+              "appear_t": 3.6
+            }
+          ]
+        },
+        {
+          "scene_index": 2,
+          "arm_pose": "point_right",
+          "voice_text": "Bộ não con người được lập trình để tiết kiệm năng lượng. Vùng hạch hạnh nhân xem việc khó là mối đe dọa, và tự động bật chế độ trì hoãn để bảo vệ bạn trong vùng an toàn!",
+          "subtitles": [
+            {"start_pct": 0.0, "end_pct": 0.35, "text": "NÃO BỘ TIẾT KIỆM NĂNG LƯỢNG"},
+            {"start_pct": 0.35, "end_pct": 0.70, "text": "HẠCH HẠNH NHÂN BẬT PHẢN XẠ"},
+            {"start_pct": 0.70, "end_pct": 1.0, "text": "TRÌ HOÃN ĐỂ GIỮ BẠN AN TOÀN!"}
+          ],
+          "cards": [
+            {
+              "type": "gauge",
+              "title": "CƠ CHẾ NÃO BỘ",
+              "subtitle": "(Vùng Hạch Hạnh Nhân - Amygdala)",
+              "meter_label": "MỨC KHÁNG CỰ CỦA NÃO:",
+              "meter_pct": 94,
+              "reason_title": "NGUYÊN NHÂN GỐC RỄ:",
+              "lines": [
+                "• Não nguyên thủy muốn tiết kiệm năng lượng",
+                "• Coi công việc khó là một 'mối đe dọa'",
+                "• Tự động kích hoạt phản xạ trì hoãn!"
+              ]
+            }
+          ]
+        },
+        {
+          "scene_index": 3,
+          "arm_pose": "chin_scratch",
+          "voice_text": "Nếu bạn chần chừ quá 5 giây, não sẽ lập tức bịa ra hàng trăm lý do hợp lý để từ bỏ: để mai làm, mệt quá, hay đợi có hứng rồi tính.",
+          "subtitles": [
+            {"start_pct": 0.0, "end_pct": 0.45, "text": "NẾU CHẦN CHỪ QUÁ 5 GIÂY"},
+            {"start_pct": 0.45, "end_pct": 1.0, "text": "NÃO SẼ BỊA 100 LÝ DO ĐỂ TỪ BỎ!"}
+          ],
+          "cards": [
+            {
+              "type": "dual_top",
+              "title": "5 GIÂY VÀNG ĐẦU TIÊN!",
+              "theme": "primary",
+              "lines": [
+                "CỬA SỔ HÀNH ĐỘNG DUY NHẤT:",
+                "Khoảng thời gian trước khi não bật phanh hãm"
+              ],
+              "appear_t": 0.0
+            },
+            {
+              "type": "dual_bottom",
+              "title": "NÃO TỰ BỊA 100 LÝ DO ĐỂ BỎ!",
+              "theme": "danger",
+              "lines": [
+                "KHI QUÁ 5 GIÂY CHẦN CHỪ:",
+                "- 'Để mai làm cũng chưa muộn'",
+                "- 'Hôm nay hơi mệt, đợi có hứng rồi tính'"
+              ],
+              "appear_t": 1.2
+            }
+          ]
+        },
+        {
+          "scene_index": 4,
+          "arm_pose": "open_palms",
+          "voice_text": "Vì vậy, đừng bao giờ ngồi chờ cảm hứng. Hãy đếm ngược 5, 4, 3, 2, 1 và đứng bật dậy làm ngay. Chính hành động mới tạo ra cảm hứng, chứ cảm hứng không bao giờ tự đến!",
+          "subtitles": [
+            {"start_pct": 0.0, "end_pct": 0.35, "text": "ĐỪNG NGỒI CHỜ CẢM HỨNG!"},
+            {"start_pct": 0.35, "end_pct": 0.70, "text": "ĐẾM 5-4-3-2-1 VÀ HÀNH ĐỘNG NGAY!"},
+            {"start_pct": 0.70, "end_pct": 1.0, "text": "HÀNH ĐỘNG MỚI SINH RA CẢM HỨNG!"}
+          ],
+          "cards": [
+            {
+              "type": "dual_top",
+              "title": "SAI LẦM: CHỜ CẢM HỨNG",
+              "theme": "danger",
+              "lines": [
+                "• Ngồi đợi có hứng mới bắt tay làm",
+                "• Não sẽ không bao giờ tự cho cảm hứng!"
+              ],
+              "badge": "VÒNG LẶP TRÌ HOÃN THẤT BẠI",
+              "appear_t": 0.0
+            },
+            {
+              "type": "dual_bottom",
+              "title": "QUY TẮC: 5 - 4 - 3 - 2 - 1",
+              "theme": "success",
+              "lines": [
+                "• Đếm ngược và đứng bật dậy làm ngay",
+                "• Cắt đứt hoàn toàn phanh hãm của não bộ"
+              ],
+              "badge": "HÀNH ĐỘNG MỚI SINH CẢM HỨNG!",
+              "appear_t": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dunning_kruger_effect",
+      "title": "Hiệu ứng Dunning-Kruger (Càng biết ít, càng tự tin)",
+      "header_tag": "TÂM LÝ HỌC XÃ HỘI · HIỆU ỨNG DUNNING-KRUGER",
+      "output_filename": "stickman_dunning_kruger_effect.mp4",
+      "status": "done",
+      "scenes": [
+        {
+          "scene_index": 1,
+          "arm_pose": "coffee",
+          "voice_text": "Tại sao những người kém cỏi lại thường to mồm và tự tin nhất trong mọi cuộc tranh luận, còn chuyên gia thực thụ thì lại hay im lặng và dè dặt?",
+          "subtitles": [
+            {"start_pct": 0.0, "end_pct": 0.45, "text": "TẠI SAO NGƯỜI KÉM CỎI"},
+            {"start_pct": 0.45, "end_pct": 1.0, "text": "LẠI THƯỜNG TO MỒM VÀ TỰ TIN NHẤT?"}
+          ],
+          "cards": [
+            {
+              "type": "dual_top",
+              "title": "KẺ THÙNG RỖNG KÊU TO",
+              "theme": "danger",
+              "lines": [
+                "• Tự tin 100%, to mồm nhất trong nhóm",
+                "• Luôn tranh cãi dữ dội về mọi chủ đề"
+              ],
+              "badge": "ẢO TƯỞNG SỨC MẠNH BẢN THÂN",
+              "appear_t": 0.8
+            },
+            {
+              "type": "dual_bottom",
+              "title": "CHUYÊN GIA THỰC THỤ",
+              "theme": "primary",
+              "lines": [
+                "• Thường im lặng lắng nghe và quan sát",
+                "• Thận trọng, đĩnh đạc trong từng kết luận"
+              ],
+              "badge": "KHIÊM NHƯỜNG & SÂU SẮC",
+              "appear_t": 3.6
+            }
+          ]
+        },
+        {
+          "scene_index": 2,
+          "arm_pose": "point_right",
+          "voice_text": "Tâm lý học gọi đây là Hiệu ứng Dunning-Kruger. Khi chỉ mới biết một chút kiến thức bề nổi, não bộ bị ảo tưởng và đẩy sự tự tin lên tột đỉnh, gọi là Đỉnh cao của sự thiếu hiểu biết!",
+          "subtitles": [
+            {"start_pct": 0.0, "end_pct": 0.35, "text": "HIỆU ỨNG DUNNING-KRUGER"},
+            {"start_pct": 0.35, "end_pct": 0.70, "text": "BIẾT CHÚT ÍT BỀ NỔI"},
+            {"start_pct": 0.70, "end_pct": 1.0, "text": "LẠI TƯỞNG MÌNH LÀ CHUYÊN GIA!"}
+          ],
+          "cards": [
+            {
+              "type": "gauge",
+              "title": "HIỆU ỨNG DUNNING-KRUGER",
+              "subtitle": "(Đỉnh cao của sự thiếu hiểu biết)",
+              "meter_label": "MỨC TỰ TIN ẢO TƯỞNG:",
+              "meter_pct": 96,
+              "reason_title": "CƠ CHẾ TÂM LÝ:",
+              "lines": [
+                "• Mới biết chút kiến thức da lông bên ngoài",
+                "• Não bộ bị đánh lừa bởi thông tin bề nổi",
+                "• Tự ảo tưởng mình thấu hiểu toàn bộ!"
+              ]
+            }
+          ]
+        },
+        {
+          "scene_index": 3,
+          "arm_pose": "chin_scratch",
+          "voice_text": "Chỉ khi thực sự đào sâu học hỏi, bạn mới nhận ra đại dương tri thức rộng lớn thế nào và rơi xuống Thung lũng tuyệt vọng. Lúc này, sự tự kiêu mới nhường chỗ cho khiêm nhường.",
+          "subtitles": [
+            {"start_pct": 0.0, "end_pct": 0.45, "text": "KHI ĐÀO SÂU HỌC HỎI THỰC SỰ"},
+            {"start_pct": 0.45, "end_pct": 1.0, "text": "BẠN RƠI XUỐNG THUNG LŨNG TUYỆT VỌNG!"}
+          ],
+          "cards": [
+            {
+              "type": "dual_top",
+              "title": "RƠI XUỐNG 'THUNG LŨNG TUYỆT VỌNG'",
+              "theme": "primary",
+              "lines": [
+                "KHI ĐÀO SÂU HỌC HỎI:",
+                "Nhận ra đại dương tri thức quá khổng lồ"
+              ],
+              "appear_t": 0.0
+            },
+            {
+              "type": "dual_bottom",
+              "title": "SỰ TỰ KIÊU SỤP ĐỔ HOÀN TOÀN!",
+              "theme": "success",
+              "lines": [
+                "BƯỚC NGOẶT CỦA SỰ THẤU HIỂU:",
+                "• Hiểu được bản thân còn vô vàn thiếu sót",
+                "• Tinh thần cầu thị và khiêm tốn nảy mầm"
+              ],
+              "appear_t": 1.2
+            }
+          ]
+        },
+        {
+          "scene_index": 4,
+          "arm_pose": "open_palms",
+          "voice_text": "Kẻ nông cạn nghĩ mình biết tất cả nên ngừng tiến bộ. Người khôn ngoan biết rõ giới hạn của mình nên không ngừng học hỏi. Biết mình chưa biết gì, chính là khởi đầu của trí tuệ đỉnh cao!",
+          "subtitles": [
+            {"start_pct": 0.0, "end_pct": 0.35, "text": "KẺ NÔNG CẠN NGHĨ BIẾT TẤT CẢ"},
+            {"start_pct": 0.35, "end_pct": 0.70, "text": "NGƯỜI KHÔN NGOAN BIẾT GIỚI HẠN"},
+            {"start_pct": 0.70, "end_pct": 1.0, "text": "BIẾT MÌNH CHƯA BIẾT LÀ ĐỈNH CAO!"}
+          ],
+          "cards": [
+            {
+              "type": "dual_top",
+              "title": "KẺ NÔNG CẠN: TỰ ĐẮC",
+              "theme": "danger",
+              "lines": [
+                "• Nghĩ mình biết tất cả -> Ngừng phát triển",
+                "• Mãi dậm chân tại đỉnh cao của sự ngộ nhận"
+              ],
+              "badge": "ẢO TƯỞNG THẮNG THẾ TRÍ TUỆ",
+              "appear_t": 0.0
+            },
+            {
+              "type": "dual_bottom",
+              "title": "NGƯỜI KHÔN NGOAN THỰC THỤ",
+              "theme": "success",
+              "lines": [
+                "• Biết rõ giới hạn tri thức của bản thân",
+                "• Không ngừng học hỏi, lắng nghe và quan sát"
+              ],
+              "badge": "BIẾT MÌNH CHƯA BIẾT: ĐỈNH CAO!",
+              "appear_t": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
